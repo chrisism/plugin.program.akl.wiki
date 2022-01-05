@@ -11,3 +11,6 @@ and download the ZIP file of the version you want. Use this ZIP file to install 
 ## Installing the latest beta version ##
 Release candidates and beta versions can be found on the [dev repository](https://github.com/chrisism/repository.chrisism.dev). Simply collect the version you like from there.  
 If you want to be really experimental you can clone/download the code from the dev branch and start using that version. Be aware of breaking changes in that version!
+
+## Install plugins
+Just like the addon itself you can use the repositories as mentioned above. If you want to install it manually, go to [this link](https://github.com/chrisism/repository.chrisism) and select of the script.akl.*** plugins.
