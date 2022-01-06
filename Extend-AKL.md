@@ -1,0 +1,27 @@
+# Develop on AKL
+So you want to add something to the codebase? Be my guest and get your fork through Github. Do notice that AKL applies [GitFlow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow), meaning we do not touch the master/main branch for active development. The unstable version, or active development version is in the 'dev' branch. Once we are ready to ship a new release we start release/1.x.x branches which builds new release candidates available in my beta kodi repository. In special cases when something is broken in the stable, we create a hotfix branch from master to solve this.  
+So create your fork, make your feature branches based on dev and I'll see your Pull Requests coming in.
+
+## Publish script
+The .build directory in each project has a nice little helper tool in python. If you run the publish.py script it will build and publish the addon into your Kodi addons directory. You'll need to add a couple of environment vars (recommend using virtual envs and local .env files).  
+``
+PWD=<your work/project directory, linux users might not need this>  
+ADDON_KODI_DIR=<Kodi addons directory ...\Kodi\addons\>  
+ADDON_NAME=plugin.program.akl  
+ADDON_SRCPATHS=<glob patterns of files to copy**/*.py:**/*.md:**/*.xml.....>
+``
+
+# Create your own plugin addon for AKL
+Get the module addon.
+
+# Bugs & feature requests
+You can ask for feature requests in the [kodi forum thread](https://forum.kodi.tv/showthread.php?tid=366351) or directly on GitHub.
+
+If you find a bug or Kodi shows an error in AKL you can report it in this thread or in GitHub. In your report try to be descriptive about the problem and the steps you do that cause it. Also, **report your operating system, Kodi version and AKL version**. If AKL crashes it is very important that you post a **debug log** in order to locate the cause of the bug so I can fix it. To generate a **debug log**, unless otherwise told, follow these steps:
+1. In Kodi Settings, **turn Kodi debug log OFF**.
+2. In AKL addon settings, go to "Advanced" tab and **set the "Log level" option to DEBUG**.
+3. Reproduce the bug.
+4. Put your [Kodi log file](https://kodi.wiki/view/Log_file/Advanced) in [paste.kodi.tv](https://paste.kodi.tv).
+You can use the [Kodi Logfile Uploader](https://forum.kodi.tv/showthread.php?tid=288153) addon to help with the log upload process. Thanks to Ronie for this fine addon.
+
+Any feature requests or issues that get picked up will be put on the [Story board](https://dev.azure.com/jnpro/AKL/_boards/board/t/AKL%20Team/Stories). There you can monitor progress on work.
