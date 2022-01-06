@@ -4,15 +4,15 @@ So create your fork, make your feature branches based on dev and I'll see your P
 
 ## Publish script
 The .build directory in each project has a nice little helper tool in python. If you run the publish.py script it will build and publish the addon into your Kodi addons directory. You'll need to add a couple of environment vars (recommend using virtual envs and local .env files).  
-``
-PWD=<your work/project directory, linux users might not need this>  
-ADDON_KODI_DIR=<Kodi addons directory ...\Kodi\addons\>  
-ADDON_NAME=plugin.program.akl  
-ADDON_SRCPATHS=<glob patterns of files to copy**/*.py:**/*.md:**/*.xml.....>
-``
+
+> ``PWD=your work/project directory, linux users might not need this``    
+> ``ADDON_KODI_DIR=Kodi addons directory ...\Kodi\addons\``    
+> ``ADDON_NAME=plugin.program.akl``    
+> ``ADDON_SRCPATHS=<glob patterns of files to copy**/*.py:**/*.md:**/*.xml.....>``
 
 # Create your own plugin addon for AKL
-Get the module addon.
+Currently we support plugins for adding either custom launchers, scanners or scrapers. First off, your addon should have a dependency on the [``script.module.akl``](https://github.com/chrisism/script.module.akl) library so that you can properly extend the functionalities.
+
 
 # Bugs & feature requests
 You can ask for feature requests in the [kodi forum thread](https://forum.kodi.tv/showthread.php?tid=366351) or directly on GitHub.
