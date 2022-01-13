@@ -2,8 +2,17 @@
 So you want to add something to the codebase? Be my guest and get your fork through Github. Do notice that AKL applies [GitFlow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow), meaning we do not touch the master/main branch for active development. The unstable version, or active development version is in the 'dev' branch. Once we are ready to ship a new release we start release/1.x.x branches which builds new release candidates available in my beta kodi repository. In special cases when something is broken in the stable, we create a hotfix branch from master to solve this.  
 So create your fork, make your feature branches based on dev and I'll see your Pull Requests coming in.
 
-## Publish script
-The .build directory in each project has a nice little helper tool in python. If you run the publish.py script it will build and publish the addon into your Kodi addons directory. You'll need to add a couple of environment vars (recommend using virtual envs and local .env files).  
+## Prepare
+To be prepared we recommend to read up on some python development information. It is recommended to create a virtual environment for your project.
+
+## Tooling
+You can install the kodi.tools set in your project to help out with some tasks during development. Check the [github](https://github.com/chrisism/kodi.tools) page for more details. With this pip command you can install the tools in your project.
+```bash
+pip install kodi.tools
+```
+
+Read the documentation for how to use the tools. For example if you run the publish script it will build and publish the addon into your Kodi addons directory.
+You'll need to add a couple of environment vars (recommend using virtual envs and local .env files).  
 
 > ``PWD=your work/project directory, linux users might not need this``    
 > ``ADDON_KODI_DIR=Kodi addons directory ...\Kodi\addons\``    
