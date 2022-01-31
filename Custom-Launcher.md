@@ -5,4 +5,6 @@ Here we go through how to create a custom launcher plugin for AKL. We assume you
 A good example is the default plugin for AKL. Get the code [here](https://github.com/chrisism/script.akl.defaults). We will refer to this codebase.
 
 ## The launcher base class: LauncherABC
-You will need to create your own implementation of the LauncherABC class which you can import from *akl.launchers* from the *script.akl.module* package. 
+Although it is completely possible to code everything yourself the way you like, there is some code in module package that can make it easier. You will need to create your own implementation of the LauncherABC class which you can import from *akl.launchers* from the *script.akl.module* package. 
+
+The base class will take care of picking the correct executor, a class that decides depending on the OS how it should execute external applications or scripts. 
