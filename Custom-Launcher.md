@@ -7,15 +7,35 @@ A good example is the default plugin for AKL. Get the code [here](https://github
 ## The launcher base class: LauncherABC
 Although it is completely possible to code everything yourself the way you like, there is some code in module package that can make it easier. You will need to create your own implementation of the LauncherABC class which you can import from *akl.launchers* from the *script.akl.module* package. 
 
-When extending this class you will need to implement the following abstract methods.
+When extending this class you will need to implement the several abstract methods. Some are for general information, some for configuring the launcher for a specific case (ROM or collections), some for the actual launching.
 
-### get_name()
+### Constructor / Initialization
+When you create a new instance of the launcher you will need to pass through some arguments to the base class. 
+
+```python
+def __init__(self,
+  launcher_id: str,     # unique id for this instance provided by AKL (empty if new)
+  romcollection_id: str,# unique id of the collection being used
+  rom_id: str,          # unique id of the ROM being launched or configured
+  webservice_host:str,  # host url/ip of the AKL webserve. Will be passed through from AKL when the addon is called
+  webservice_port:int,  # host port of the AKL webserve. Will be passed through from AKL when the addon is called
+  executorFactory: ExecutorFactoryABC = None,   # Factory class for creating executors  
+  execution_settings: ExecutionSettings = None  # Settings for the executor instance
+```
+
+Most of the arguments you can pass through from the sys arguments provided when the addon is called through AKL, see [here](https://github.com/chrisism/plugin.program.akl/wiki/Custom-AKL-plugin#defaultpy). 
+But the executor factory and settings should be created by you beforehand. The executorfactory creates Executor instances based on your OS and preferences. The Executor does all the heavy duty work of actually calling external apps or scripts. You can get one through the *get_executor_factory* function you can import from *akl.launchers* from the module. Check the [code](https://github.com/chrisism/script.module.akl/blob/a6783614a612f97121913c7a331276c85cf7553e/lib/akl/launchers.py#L32) for more details.
+
+### General information
+These methods will probably be deprecated soon enough and will get the data from the settings file etc.
+**get_name()**
 A simple method to give back the 'friendly' name of this addon. 
 
-### get_launcher_addon_id()
+**get_launcher_addon_id()**
 This will return the addon id. 
 
-### _builder_get_wizard()
+### Configuration
+**_builder_get_wizard()**
 
 
 The base class will take care of picking the correct executor, a class that decides depending on the OS how it should execute external applications or scripts. 
