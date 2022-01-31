@@ -42,6 +42,29 @@ The *--type* argument is there so you can build a single addon which can be used
 Depending if the item selected in AKL is a single ROM or a whole collection, either the rom_id or the rom_collection_id will be provided. For instance you can scrape a single game or you can scrape all of games in a complete collection.  
 The server host and port are there for the HTTP communication with the AKL instance. This will mostly be done by the base classes of the launchers, scanners and scrapers. 
 
+## settings.xml
+Each addon can have it's own configuration or settings. The settings for each addon can be found in the settings.xml file. For a plugin addon it is the same. We also use the settings file of AKL plugins to recognize them when we scan through available addons in kodi. So it is **mandatory** to have the following settings in your plugin's settings file. Notice that settings are made hidden by setting the level on 4.
+
+```xml
+<setting id="akl.enabled" type="boolean" label="Enable as AKL plugin" help="">
+    <level>4</level>
+    <default>true</default>
+    <control type="toggle"/>
+</setting>
+<setting id="akl.plugin_types" type="string" label="AKL plugin type(s)" help="">
+    <level>4</level>
+    <default>LAUNCHER|SCANNER</default>
+</setting>
+```
+
+**akl.enabled**
+This is a simple boolean flag that should always be set on 'true'. This is the main flag to recognize a plugin addon.
+
+**akl.plugin_types**
+With this setting you can determine the type of plugins the addon supports. You can choose from LAUNCHER, SCANNER or SCRAPER. It is possible to support multiple types. In that case you will need to separate the types with a | symbol.
+
+More settings are available but depend on the type of plugin you are making. Further details will be covered in the specific pages you can see under the next paragraph.
+
 ## Implement further
 What you will actually do when the addon receives the previous arguments is all up to you. However, we do have some base classes ready that covers the most basic stuff and helps you to quickly come up with the actual operation you want to do.  
 Read more here:
