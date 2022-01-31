@@ -47,3 +47,6 @@ def _builder_get_wizard(self, wizard):
 
     return wizard
 ```
+
+**_build_pre_wizard_hook** and **_build_post_wizard_hook**  
+These methods are pre- and post hooks for when the wizard is executed. So use the pre method to preconfigure any settings you will need during the wizard steps. Use the post method to adjust or do more stuff after the user has provided the settings.
