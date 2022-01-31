@@ -27,15 +27,23 @@ Most of the arguments you can pass through from the sys arguments provided when 
 But the executor factory and settings should be created by you beforehand. The executorfactory creates Executor instances based on your OS and preferences. The Executor does all the heavy duty work of actually calling external apps or scripts. You can get one through the *get_executor_factory* function you can import from *akl.launchers* from the module. Check the [code](https://github.com/chrisism/script.module.akl/blob/a6783614a612f97121913c7a331276c85cf7553e/lib/akl/launchers.py#L32) for more details.
 
 ### General information
-These methods will probably be deprecated soon enough and will get the data from the settings file etc.
-**get_name()**
-A simple method to give back the 'friendly' name of this addon. 
-
-**get_launcher_addon_id()**
-This will return the addon id. 
+These methods will probably be deprecated soon enough and will get the data from the settings file etc.  
+**get_name()** : A simple method to give back the 'friendly' name of this addon.   
+**get_launcher_addon_id()** : This will return the addon id. 
 
 ### Configuration
-**_builder_get_wizard()**
+These methods are involved in configuring the addon or plugin for a specific ROM or collection. The resulting configuration will be stored in the AKL database for that case and re-used when that specific case is called again.  
 
+**_builder_get_wizard()**  
+This method is called by the base class when a launcher is being configured. It will expect a [wizard](https://github.com/chrisism/script.module.akl/blob/a6783614a612f97121913c7a331276c85cf7553e/lib/akl/utils/kodi.py#L583), a linked or stacked collection of kodi dialogs that will follow eachother up and guide the user in configuring the launcher usecase. The dialogs are linked through the [decorator pattern](https://en.wikipedia.org/wiki/Decorator_pattern). The result of going through the wizard is a dictionary of settings that is stored in AKL. Each wizard dialog is associated with a key-value pair of that dictionary. If you need to do more than just simply setting the value for a key there is also support for calling helper methods when a dialog shows or leaves.    
+The akl module supports many different types of wizard dialogs. Take your pick and link them together.
 
-The base class will take care of picking the correct executor, a class that decides depending on the OS how it should execute external applications or scripts. 
+Here is an example of the default plugin where the users must setup a path to the application and add arguments.
+```python
+def _builder_get_wizard(self, wizard):    
+    wizard = kodi.WizardDialog_FileBrowse(wizard, 'application', 'Select the launcher application', 1, self._builder_get_appbrowser_filter)
+    wizard = kodi.WizardDialog_Dummy(wizard, 'args', '', self._builder_get_arguments_from_application_path)
+    wizard = kodi.WizardDialog_Keyboard(wizard, 'args', 'Application arguments')
+
+    return wizard
+```
