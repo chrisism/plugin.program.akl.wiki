@@ -7,4 +7,15 @@ A good example is the default plugin for AKL. Get the code [here](https://github
 ## The launcher base class: LauncherABC
 Although it is completely possible to code everything yourself the way you like, there is some code in module package that can make it easier. You will need to create your own implementation of the LauncherABC class which you can import from *akl.launchers* from the *script.akl.module* package. 
 
+When extending this class you will need to implement the following abstract methods.
+
+### get_name()
+A simple method to give back the 'friendly' name of this addon. 
+
+### get_launcher_addon_id()
+This will return the addon id. 
+
+### _builder_get_wizard()
+
+
 The base class will take care of picking the correct executor, a class that decides depending on the OS how it should execute external applications or scripts. 
