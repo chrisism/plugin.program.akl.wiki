@@ -20,8 +20,8 @@ You'll need to add a couple of environment vars (recommend using virtual envs an
 > ``ADDON_SRCPATHS=<glob patterns of files to copy**/*.py:**/*.md:**/*.xml.....>``
 
 # Create your own plugin addon for AKL
-Currently we support plugins for adding either custom launchers, scanners or scrapers. First off, your addon should have a dependency on the [``script.module.akl``](https://github.com/chrisism/script.module.akl) library so that you can properly extend the functionalities.  
-Also you will need to understand how to work with python, git and how to create you own kodi addons. So if you not already have this knowledge you might want to start by checking out the official kodi [documentation](https://kodi.wiki/view/Add-on_development) about creating your own addons.  
+Currently we support plugins for adding either custom launchers, scanners or scrapers. It helps a lot if your addon has a dependency on the [``script.module.akl``](https://github.com/chrisism/script.module.akl) library so that you can properly extend the functionalities.  
+Also important is that you will need to understand how to work with python, git and how to create you own kodi addons. So if you not already have this knowledge you might want to start by checking out the official kodi [documentation](https://kodi.wiki/view/Add-on_development) about creating your own addons.  
 Once you have read up on all of that you might want to read the following topics here:
 - [General AKL plugin setup](https://github.com/chrisism/plugin.program.akl/wiki/Custom-AKL-plugin)
 - [Custom launcher](https://github.com/chrisism/plugin.program.akl/wiki/Custom-Launcher)
