@@ -19,6 +19,40 @@ def __init__(self,
   webservice_port:int,    # host port of the AKL webserve. Will be passed through from AKL when the addon is called
   progress_dialog: kodi.ProgressDialog):  # a progress dialog 
 ```
+
+So after you have created the instance depending on the requested command send through by AKL, you need to call the correct methods to make it work. 
+
+**configure cmd**  
+Configuring can be done for new cases and for existing cases. For this you need to call the *.configure()* method and if succesfull store the created settings in the AKL addon.
+```python
+if scanner.configure():
+  scanner.store_settings()
+```
+
+**scan cmd**  
+You create the instance and you need to call the *.scan()* method to actually make it scan. The results of the scan action needs to be stored in the AKL addon. If you call the *.store_scanned_roms()* method it will do that for you.
+
+```python
+scanner.scan()
+progress_dialog.endProgress()
+
+logger.debug('scan_for_roms(): Finished scanning')
+
+amount_dead = scanner.amount_of_dead_roms()
+if amount_dead > 0:
+  logger.info('scan_for_roms(): {} roms marked as dead'.format(amount_dead))
+  scanner.remove_dead_roms()
+
+amount_scanned = scanner.amount_of_scanned_roms()
+if amount_scanned == 0:
+  logger.info('scan_for_roms(): No roms scanned')
+else:
+  logger.info('scan_for_roms(): {} roms scanned'.format(amount_scanned))
+  scanner.store_scanned_roms()
+
+kodi.notify('ROMs scanning done')
+```
+
 ### General information
 These methods will probably be deprecated soon enough and will get the data from the settings file etc.  
 **get_name()** : A simple method to give back the 'friendly' name of this addon.  
@@ -29,3 +63,41 @@ These methods are involved in configuring the addon or plugin for a specific ROM
 
 **def configure(self) -> bool**  
 This method is called when the plugin needs to configure a scanner instance for a specific ROM collection case. It needs to provide the user with options or steps to fill in all the needed settings to make the plugin work for the specific case.
+It returns True if Scanner was sucesfully built and it returns False if Scanner was not built (user canceled the dialogs or some other error happened). Just like with the [launcher](https://github.com/chrisism/plugin.program.akl/wiki/Custom-Launcher#configuration) you can use the wizard dialogs to guide the user through the process. In this method the *scanner_settings* dictionary, a instance variable should be set.
+
+### Scanning 
+The main process of the scanner is to find new items to add to your collection and to clean up dead or removed items in that same collection. This can be achieved with the following two methods.  
+
+**def scan(self):**  
+The actual scan method that collects new items for the collection. All entries scanned should be added to the *scanned_roms* instance variable, an array of ROMObj items. When the scan operation is completed, the collected roms should be saved.  
+
+**def cleanup(self):**
+The method to clean up dead or removed items from the collection. Just like the scan method it will find dead or removed items in your collection and add those the *marked_dead_roms* instance variable, which is an array of ROMObj items.
+
+### Alternative base class: RomScannerStrategy
+You can implement all the scanning and cleaning in your scanner class yourself, or you can extend from the RomScannerStrategy class instead and already have a lot of work done for you. This base class will cover the methods mentioned above and instead provide different abstract methods to implement doing only a portion of the work.  
+
+**def _configure_get_wizard(self, wizard) -> kodi.WizardDialog**
+This method is for configuring a new instance of a Scanner. The base class will provide you with the starting wizard dialog instance as the parameter. You then can extend the wizard flow by linking your own dialogs to guide the user.  
+For example you can ask for a directory and how to scan that directory.
+
+```python
+  wizard = kodi.WizardDialog_FileBrowse(wizard, 'rompath', 'Select the ROMs path',0, '')
+  wizard = kodi.WizardDialog_YesNo(wizard, 'scan_recursive','Scan recursive', 'Scan through this directory and any subdirectories?')
+```
+
+**def _configure_get_edit_options(self) -> dict**  
+The method which is called when the user wants to configure an already existing scanner instance. It expects a dictionary which can be used to show the user a select list of options to configure. The keys of this dictionary are delegates (function calls) which will be called if the user select one of them from the select list. The follow up on this should be implemented by you.  
+    
+**def _configure_pre_wizard_hook(self)** and **def _configure_post_wizard_hook(self)**  
+These methods are pre- and post hooks for when the wizard is executed. So use the pre method to preconfigure any settings you will need during the wizard steps. Use the post method to adjust or do more stuff after the user has provided the settings.  
+ 
+**def _getCandidates(self, launcher_report: report.Reporter) -> typing.List[ROMCandidateABC]:**  
+This method should retrieve the candidates to be processed. In the case of a file scanner this is the place the actually scan the files.
+The method also receives a Reporter class which can be used the log actions. Does actions are stored in a txt file and later retrievable by the user.  
+
+**def _getDeadRoms(self, candidates:typing.List[ROMCandidateABC], roms: typing.List[ROMObj]) -> typing.List[ROMObj]**  
+This method checks a given list of found candidates against a list of existing entries in the collection. This way it can detect dead or removed entries and mark them as such.  
+
+**def _processFoundItems(self, candidates:typing.List[ROMCandidateABC], roms:typing.List[ROMObj], launcher_report: report.Reporter) -> typing.List[ROMObj]**
+When all the candidates are collected this method will actually convert those which are new to ROMObj items which can be stored in AKL.
