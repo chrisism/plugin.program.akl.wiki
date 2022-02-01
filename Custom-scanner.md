@@ -20,6 +20,12 @@ def __init__(self,
   progress_dialog: kodi.ProgressDialog):  # a progress dialog 
 ```
 ### General information
-These methods will probably be deprecated soon enough and will get the data from the settings file etc.
-**get_name()** : A simple method to give back the 'friendly' name of this addon.
-**get_scanner_addon_id()** : This will return the addon id.
+These methods will probably be deprecated soon enough and will get the data from the settings file etc.  
+**get_name()** : A simple method to give back the 'friendly' name of this addon.  
+**get_scanner_addon_id()** : This will return the addon id.  
+
+### Configuration
+These methods are involved in configuring the addon or plugin for a specific ROM collection. The resulting configuration will be stored in the AKL database for that case and re-used when that specific case is called again.  
+
+**def configure(self) -> bool**  
+This method is called when the plugin needs to configure a scanner instance for a specific ROM collection case. It needs to provide the user with options or steps to fill in all the needed settings to make the plugin work for the specific case.
