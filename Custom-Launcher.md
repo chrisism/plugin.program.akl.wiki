@@ -24,7 +24,32 @@ def __init__(self,
 ```
 
 Most of the arguments you can pass through from the sys arguments provided when the addon is called through AKL, see [here](https://github.com/chrisism/plugin.program.akl/wiki/Custom-AKL-plugin#defaultpy). 
-But the executor factory and settings should be created by you beforehand. The executorfactory creates Executor instances based on your OS and preferences. The Executor does all the heavy duty work of actually calling external apps or scripts. You can get one through the *get_executor_factory* function you can import from *akl.launchers* from the module. Check the [code](https://github.com/chrisism/script.module.akl/blob/a6783614a612f97121913c7a331276c85cf7553e/lib/akl/launchers.py#L32) for more details.
+But the executor factory and settings should be created by you beforehand. The executorfactory creates Executor instances based on your OS and preferences. The Executor does all the heavy duty work of actually calling external apps or scripts. You can get one through the *get_executor_factory* function you can import from *akl.launchers* from the module. Check the [code](https://github.com/chrisism/script.module.akl/blob/a6783614a612f97121913c7a331276c85cf7553e/lib/akl/launchers.py#L32) for more details.  
+
+Depending on the call done by AKL it either needs to configure the launcher or actually launch. So you default.py file should react on that. 
+ 
+**configure cmd**  
+Call the *.build()* method on the launcher class and if succesfull you can store the settings in AKL.
+```python
+if launcher.build():
+  launcher.store_settings()
+```
+
+**launch cmd**  
+Call the launch method on the launcher class. Don't forget to get the executor factory and settings.
+```python
+executor_factory = get_executor_factory(report_path)
+launcher = AppLauncher(
+  args.akl_addon_id, 
+  args.romcollection_id, 
+  args.rom_id, 
+  args.server_host, 
+  args.server_port,
+  executor_factory, 
+  execution_settings)
+
+launcher.launch()
+```
 
 ### General information
 These methods will probably be deprecated soon enough and will get the data from the settings file etc.  
