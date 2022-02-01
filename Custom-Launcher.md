@@ -119,7 +119,7 @@ Here is an overview of placeholders being replaced when using the base class imp
 | $romID$ | Unique database id from AKL for this ROM | 
 | $romtitle$ | Name/title as stored in AKL | 
 
-Aside from these hardcoded placeholders it will also go through some of the data dictionaries like the launcher settings, the ROM instance and the ROM scanned data, looking for place holders in the format of *$<key>$* and replace those with the corresponding value.  
+Aside from these hardcoded placeholders it will also go through some of the data dictionaries like the launcher settings, the ROM instance and the ROM scanned data, looking for place holders in the format of *$key$* and replace those with the corresponding value.  
 So $m_year$ will be substituted with the release year set in the metadata of the ROM.
 
 **application.launch()**  
