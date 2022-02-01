@@ -51,7 +51,7 @@ def _builder_get_wizard(self, wizard):
 **_build_pre_wizard_hook()** and **_build_post_wizard_hook()**  
 These methods are pre- and post hooks for when the wizard is executed. So use the pre method to preconfigure any settings you will need during the wizard steps. Use the post method to adjust or do more stuff after the user has provided the settings.
 
-**_builder_get_edit_option()*  
+**_builder_get_edit_option()**  
 While we use the wizard dialogs for configuring a new instance of the launcher, in the case of an existing one which we like to edit we use a simple select list dialog for each of the configurable settings. The *_builder_get_edit_options* method is called and expects a dictionary containing delegates (function calls) as keys and the descriptive names as values.  
 The base class will present the user a select list containing the descriptive namesand once one is selected will execute the associated delegate, calling the method. You can create your own methods that deal with actual editting of the setting.
 
