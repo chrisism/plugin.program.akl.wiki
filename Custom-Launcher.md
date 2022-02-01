@@ -96,6 +96,18 @@ We currently have the following Executors available:
 - WindowsExecutor (default application execution on windows)
 - WebBrowserExecutor (opens URI formats with the webbrowser module from python)
 
+The ExecutorFactory also accepts ExecutorSettings which by default are retrieved from the addon settings. With these settings you can adjust several behaviours of Kodi when the Executor does the actual execution.
+```python
+class ExecutionSettings(object):
+  is_non_blocking = True
+  toggle_window = False
+  display_launcher_notify = True
+  media_state_action = 0 # id="media_state_action" default="0" values="Stop|Pause|Let Play"
+  suspend_audio_engine = False
+  suspend_screensaver = True
+  delay_tempo = 1000
+```
+
 For more look into the code on [github](https://github.com/chrisism/script.module.akl/blob/main/lib/akl/executors.py).
 
 **launcher.get_application()**  
