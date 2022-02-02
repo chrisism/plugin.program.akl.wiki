@@ -101,3 +101,32 @@ This method checks a given list of found candidates against a list of existing e
 
 **def _processFoundItems(self, candidates:typing.List[ROMCandidateABC], roms:typing.List[ROMObj], launcher_report: report.Reporter) -> typing.List[ROMObj]**
 When all the candidates are collected this method will actually convert those which are new to ROMObj items which can be stored in AKL.
+
+### ROMObj, ROMCandidate
+We introduce a couple of classes for refering to the ROMs we want to work with. The *ROMObj* is the entity you use to communicate with the AKL webserver. When you send ROMs to be stored they should be of this type. If you request the ROMs available for a certain collection you will receive a list of entities of this type. More about ROMObj in the page about the [API]().  
+However, actual ROMs are different from potential ROMs that we found on disk for example. These are the ROM candidates which have the type *ROMCandidate*. But what an actual candidate may look like is all up to you. The ROMCandidateABC class only needs the following two methods implemented.  
+**get_ROM() -> ROMObj**: A method that converts the candidate into a ROMObj te be send to AKL.  
+**get_sort_value() -> str**: A value to sort a collection of candidates on.  
+You can introduce your own candidate classes that deal with the type of scanning you are doing. If it is file disk scanning they might be references to files, if it is some online scanning then it might be JSON objects. It all depends on your case.  
+An example of the ROMFileCandidate:
+```python
+class ROMFileCandidate(ROMCandidateABC):
+    
+    def __init__(self, file: io.FileName):
+        self.file = file
+        super(ROMFileCandidate, self).__init__()
+        
+    def get_ROM(self) -> api.ROMObj:
+        rom = api.ROMObj()
+        scanned_data = {
+            'file': self.file.getPath(),
+            'identifier': self.file.getBaseNoExt()
+        }
+        rom.set_name(self.file.getBaseNoExt())
+        rom.set_scanned_data(scanned_data)
+        return rom
+        
+    def get_sort_value(self):
+        return self.file.getBase()
+
+```
