@@ -19,3 +19,4 @@ Plugins are available for scanning your ROMs from different locations on your di
 4. [Custom scanner](https://github.com/chrisism/plugin.program.akl/wiki/Custom-scanner)
 5. [Custom scraper](https://github.com/chrisism/plugin.program.akl/wiki/Custom-scraper)
 6. [Skinning AKL](https://github.com/chrisism/plugin.program.akl/wiki/Skins-for-AKL)
+7. [API](https://github.com/chrisism/plugin.program.akl/wiki/API)
