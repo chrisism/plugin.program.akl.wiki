@@ -1,0 +1,1 @@
+AKL runs a micro webserver so that plugins can communicate with the central addon.
