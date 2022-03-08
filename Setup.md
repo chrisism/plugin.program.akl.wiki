@@ -24,16 +24,17 @@ In the case of the *Consoles* category we add an extra layer of categories for e
     |      |  - Sega  
 ```
 # ROM Collections
-todo
+ROM Collections is as the name already implies a collection of ROMs or games within AKL. You can compose the collection by using one or multiple scanners or you can import or reference existing ROMs/games from other collections. The ability to associate multiple scanners to your collection makes it possible to have diverse collections. You can associate different sources or file directories with your collections, but treat the contents as one set.   Just like the category the collection also has a range of metadata and assets to give the collection more detail. Associate one or multiple launchers to your collection to make the ROMs or games in the collection executable with those launchers.  
+You can create ROM collections based on a certain console or you might want collections based on a popular franchise. The choice is yours.
 
 # ROMs
-todo
+The ROM is the entity that references a specific game or ROM file. It is a launchable item and can not contain child items. 
 
 # Scan
-todo
+Scanning is the process of collecting games or ROMs from a specific source and adding them to a ROM Collection. This can be a file scanner that looks up files with certain extensions or an online scanner that reads out certain online accounts or storages.
 
 # Scrape
-todo
+Scraping concerns collecting metadata and assets for all of the entities in AKL. 
 
 # Launch
-todo
+Launchers are the plugins that execute a separate application or service with a given ROM or game entity. You can create launchers of your favourite emulators or online services to open and execute one of your ROMs or games.
