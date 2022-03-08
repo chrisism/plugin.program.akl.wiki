@@ -9,6 +9,7 @@ Opening up AKL the first time you will start in an empty root with only the main
 # Categories
 Within AKL you can categorize all your ROMs and collections so that you will have a better overview of what is in your library. The way how you want to categorize is completely up to you. AKL supports multiple layers of categories, meaning that a category can have subcategories underneath. Furthermore a category in AKL has a full metadata set associated so you can give it extra details like year, studio and plot.
 
+## Example layout
 Here is an example setup where in the root we have create two main categories, namely *Arcade* and *Consoles*. Underneath *Arcade* we directly put two ROM collections for MAME ROMs and one for Capcom specific ROMs.  
 In the case of the *Consoles* category we add an extra layer of categories for each of the console suppliers. Although not shown in this example, but of course we can add ROM collections for each specific console of that supplier in the correct category.
 
@@ -23,6 +24,14 @@ In the case of the *Consoles* category we add an extra layer of categories for e
     |      |  - Nintendo   
     |      |  - Sega  
 ```
+
+## Create new category
+Open AKL and navigate to the location where you like to add the new category.
+
+## Update category
+
+## Delete category
+
 # ROM Collections
 ROM Collections is as the name already implies a collection of ROMs or games within AKL. You can compose the collection by using one or multiple scanners or you can import or reference existing ROMs/games from other collections. The ability to associate multiple scanners to your collection makes it possible to have diverse collections. You can associate different sources or file directories with your collections, but treat the contents as one set.   Just like the category the collection also has a range of metadata and assets to give the collection more detail. Associate one or multiple launchers to your collection to make the ROMs or games in the collection executable with those launchers.  
 You can create ROM collections based on a certain console or you might want collections based on a popular franchise. The choice is yours.
@@ -38,3 +47,10 @@ Scraping concerns collecting metadata and assets for all of the entities in AKL.
 
 # Launch
 Launchers are the plugins that execute a separate application or service with a given ROM or game entity. You can create launchers of your favourite emulators or online services to open and execute one of your ROMs or games.
+
+# Setting up collections
+Wintermute0110 has a some good documentation about setting up certain emulator configurations.
+Check:
+- [Setup Console](https://github.com/Wintermute0110/plugin.program.AEL.dev/wiki/Setup-Console)
+- [Setup Computer](https://github.com/Wintermute0110/plugin.program.AEL.dev/wiki/Setup-Computer)
+- [Setup Arcade](https://github.com/Wintermute0110/plugin.program.AEL.dev/wiki/Setup-Arcade)
