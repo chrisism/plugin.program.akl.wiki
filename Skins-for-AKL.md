@@ -18,6 +18,20 @@ Now if you want to show certain elements or views only for AKL and game content 
 > <expression name="InGameMode">[String.Contains(Container.FolderPath,plugin://plugin.program.ael) | String.Contains(Container.FolderPath,plugin://plugin.program.advanced.launcher) | String.Contains(Container.FolderPath,plugin://plugin.program.advanced.emulator.launcher) | String.Contains(Container.FolderPath,plugin://plugin.program.akl) | String.StartsWith(Container.FolderPath,plugin://plugin.program.advanced.MAME.launcher/) | String.Contains(Container.FolderPath,plugin://plugin.program.iagl) | Window.IsActive(games) | Container.Content(games)]</expression>
 > ```
 
+Or, if you like it a bit more fancy:
+>```xml
+>    <expression name="InGameMode">
+>        [ String.Contains(Container.FolderPath,plugin://plugin.program.ael) 
+>        | String.Contains(Container.FolderPath,plugin://plugin.program.advanced.launcher) 
+>        | String.Contains(Container.FolderPath,plugin://plugin.program.advanced.emulator.launcher) 
+>        | String.Contains(Container.FolderPath,plugin://plugin.program.akl) 
+>        | String.Contains(Container.FolderPath,plugin://plugin.program.advanced.MAME.launcher) 
+>        | String.Contains(Container.FolderPath,plugin://plugin.program.iagl) 
+>        | Window.IsActive(games) 
+>        | Container.Content(games) ]
+>    </expression>
+```
+
 # Params
 
 # List items data scheme
