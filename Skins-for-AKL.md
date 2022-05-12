@@ -25,16 +25,24 @@ Now if you want to show certain elements or views only for AKL and game content 
 >        | Window.IsActive(games) 
 >        | Container.Content(games) ]
 >    </expression>
-```
+>```
 
 # Params
+x
 
 # List items data scheme
 Each of the entity list items outputed by the AKL addon contain an extended set of metadata properties and art assets which can be used in the skin. 
 In the following paragraphs we go over each entity and describe all properties available.
 
 ## Category
-x
+The following properties are available when accessing a Category as an list item:
+| Name | Type | Description |
+| --- | --- | --- |
+| id | string/default | Unique identifier for this category |
+| name | string/default | The name of this category |
+| title | info | The name of this category |
+| genre | info | Genre |
+
 
 ## ROM Collection
 y
