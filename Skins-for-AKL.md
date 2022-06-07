@@ -2,7 +2,7 @@ Skinning and designs for AKL.
 todo
 
 # Expression
-The best solution for making views or elements in your skin visible only when Game addons are active is to make use of an expression. With this expression you can check if the correct addon is running. You can put that expression with the ```$EXP``` reference in each of the condition fields.
+The best solution for making views or elements in your skin visible only when Game addons are active is to make use of an expression. With this expression you can check if the correct addon is running. Not only does this create support for AKL, but also for AEL, IAGL and the game views of Kodi itself. You can put that expression with the ```$EXP``` reference in each of the condition fields.
 > Example
 > ```xml
 > <expression name="InGameMode">[String.Contains(Container.FolderPath,plugin://plugin.program.akl) | Window.IsActive(games) | Container.Content(games)]</expression>
@@ -25,6 +25,60 @@ Now if you want to show certain elements or views only for AKL and game content 
 >        | Window.IsActive(games) 
 >        | Container.Content(games) ]
 >    </expression>
+>```
+
+# Variables
+Here we have some examples of variables which can be used getting metadata from the Games. It has built-in support for reading the metadata from the Kodi games db or from the game launchers like AKL (AEL/IAGL).
+>```xml
+>	<!-- GAMES -->
+>	<variable name="GameTitle">
+>		<value condition="!String.IsEmpty(Game.Title)">$INFO[Game.Title]</value>
+>		<value condition="!String.IsEmpty(ListItem.Title)">$INFO[ListItem.Title]</value>
+>		<value>$INFO[ListItem.Label]</value>
+>	</variable>
+>	<variable name="GamePlot">
+>		<value condition="!String.IsEmpty(Game.Overview)">$INFO[Game.Overview]</value>
+>		<value condition="!String.IsEmpty(ListItem.Plot)">$INFO[ListItem.Plot]</value>
+>		<value>$INFO[ListItem.AddonSummary]</value>
+>	</variable>
+>	<variable name="GameStudio">
+>		<value condition="!String.IsEmpty(Game.Developer)">$INFO[Game.Developer]</value>
+>		<value>$INFO[ListItem.Studio]</value>
+>	</variable>
+>	<variable name="GameGenre">
+>		<value condition="!String.IsEmpty(Game.Genres)">$INFO[Game.Genres]</value>
+>		<value>$INFO[ListItem.Genre]</value>
+>	</variable>
+>	<variable name="GameYear">
+>		<value condition="!String.IsEmpty(Game.Year)">$INFO[Game.Year]</value>
+>		<value>$INFO[ListItem.Year]</value>
+>	</variable>
+>	<variable name="GameRating">
+>		<value>$INFO[ListItem.Rating]</value>
+>	</variable>
+>	<variable name="OneOrMoreLocalPlayersVar">
+>		<value condition="String.IsEqual(Container.ListItem.Property(nplayers),1) |
+>  String.IsEqual(ListItem.Property(nplayers),1)">$LOCALIZE[32010]</value>
+>		<value>$LOCALIZE[32011]</value>
+>	</variable>
+>	<variable name="OneOrMoreOnlinePlayersVar">
+>		<value condition="String.IsEqual(Container.ListItem.Property(nplayers_online),1) | 
+> String.IsEqual(ListItem.Property(nplayers_online),1)">$LOCALIZE[32010]</value>
+>		<value>$LOCALIZE[32011]</value>
+>	</variable>
+>	<variable name="GameAudioFlag">
+>		<value condition="String.Contains(ListItem.Property(tags),atmos)">atmos.png</value>
+>		<value condition="String.Contains(ListItem.Property(tags),dtsx) | String.Contains(ListItem.Property(tags),dts-x)">dtsx.png</value>
+>		<value condition="String.Contains(ListItem.Property(tags),dts) | String.Contains(ListItem.Property(tags),dca)">dts.png</value>
+>		<value condition="String.Contains(ListItem.Property(tags),dolby hd)">dtshd_hra.png</value>
+>		<value condition="String.Contains(ListItem.Property(tags),dolby digital)">eac3.png</value>
+>	</variable>
+>	<variable name="GameThumb">
+>		<value condition="!String.IsEmpty(ListItem.Icon)">$INFO[ListItem.Icon]</value>
+>		<value condition="!String.IsEmpty(ListItem.Art(boxfront))">$INFO[ListItem.Art(boxfront)]</value>
+>		<value condition="!String.IsEmpty(ListItem.Art(thumb))">$INFO[ListItem.Art(thumb)]</value>
+>		<value>DefaultAddonGame.png</value>
+>	</variable>
 >```
 
 # Params
