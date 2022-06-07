@@ -28,7 +28,7 @@ Now if you want to show certain elements or views only for AKL and game content 
 >```
 
 # Variables
-Here we have some examples of variables which can be used getting metadata from the Games. It has built-in support for reading the metadata from the Kodi games db or from the game launchers like AKL (AEL/IAGL).
+Here we have some examples of variables which can be used getting metadata from the Games. It has built-in support for reading the metadata from the Kodi games db with a fallback to the game launchers like AKL (AEL/IAGL).
 >```xml
 >	<!-- GAMES -->
 >	<variable name="GameTitle">
@@ -81,8 +81,6 @@ Here we have some examples of variables which can be used getting metadata from 
 >	</variable>
 >```
 
-# Params
-x
 
 # List items data scheme
 Each of the entity list items outputed by the AKL addon contain an extended set of metadata properties and art assets which can be used in the skin. 
