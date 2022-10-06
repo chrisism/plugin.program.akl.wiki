@@ -151,14 +151,14 @@ Here is an overview of placeholders being replaced when using the base class imp
 | \\$romfile\$ | Same as \\$rom$ | 
 | \\$rompath$ | rompath | 
 | \\$rombase$ | rombase | 
-| \$rombasenoext\$ | Path to ROM without filename extension | 
-| %rom% | Same as \$rom\$, legacy support | 
-| %ROM% | Same as \$rom\$, legacy support | 
-| \$romID\$ | Unique database id from AKL for this ROM | 
-| \$romtitle\$ | Name/title as stored in AKL | 
+| \$rombasenoext$ | Path to ROM without filename extension | 
+| %rom% | Same as \$rom$, legacy support | 
+| %ROM% | Same as \$rom$, legacy support | 
+| \$romID$ | Unique database id from AKL for this ROM | 
+| \$romtitle$ | Name/title as stored in AKL | 
 
 Aside from these hardcoded placeholders it will also go through some of the data dictionaries like the launcher settings, the ROM instance and the ROM scanned data, looking for place holders in the format of *$key$* and replace those with the corresponding value.  
-So \$m_year\$ will be substituted with the release year set in the metadata of the ROM.
+So \$m_year$ will be substituted with the release year set in the metadata of the ROM.
 
 **application.launch()**  
 The actual launch method in the launch class. It will call the get_application and the get_arguments methods and then get the correct executor to execute with these parameters. You can complete ignore that default implementation and directly do the action you want and skipping all the previously mentioned actions, making all the code from above obsolete.  
