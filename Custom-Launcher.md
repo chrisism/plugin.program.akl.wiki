@@ -145,7 +145,7 @@ The base class implementation already has full support for reading out the argum
 Here is an overview of placeholders being replaced when using the base class implementation:
 | Placeholder | Value |
 | --- | --- |
-| \$apppath\$ | Full path of application. e.g. c:/apps/retroarch/retroarch.exe |
+| \$$apppath\$$ | Full path of application. e.g. c:/apps/retroarch/retroarch.exe |
 | \$appbase\$ | The application file path parent/directory. e.g. c:/apps/retroarch/ |
 | \$rom\$ | Full path to ROM file. e.g. c:/roms/mygame.zip |
 | \$romfile\$ | Same as \$rom\$ | 
