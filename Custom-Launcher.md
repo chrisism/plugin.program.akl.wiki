@@ -108,13 +108,14 @@ The launcher class has several methods that will assist in combining all the nee
 
 ```python
 @abc.abstractmethod
-def execute(self, application: str, arguments: str, non_blocking: bool): pass
+def execute(self, application: str, *args, **kwargs): pass
 ```
 Depending on the OS and executor implementation it will do it's magic.  
 We currently have the following Executors available:
 - XbmcExecutor (uses the xbmc.executebuiltin command from Kodi API)
 - LinuxExecutor (os action with subprocess for linux OS)
-- AndroidExecutor (os action tailored for Android OS)
+- AndroidExecutor (os action tailored for Android OS) !! deprecated, use AndroidAcivityExecutor
+- AndroidActivityExecutor (kodi command tailored for Android OS)
 - OSXExecutor (os subprocess action tailored for OSX)
 - WindowsLnkFileExecutor (.lnk files on windows)
 - WindowsBatchFileExecutor (batch files on windows)
@@ -140,24 +141,24 @@ If not implemented in your class it will by default simply return the 'applicati
 
 **launcher.get_arguments()**  
 With the get_application method we deliver the application that will be started. However in the case of executing it for a specific ROM or game, we need to make sure the application knows which one to execute. Or maybe it needs some additional settings to make it work on system of the users. For this we use the *get_arguments* method.  
-The base class implementation already has full support for reading out the arguments value from the launcher settings and applying all kinds of variable substitution rules. Of course you can completely ignore that implementation and make your own if needed, or simply extend on it. The default plugin lets the user provide a arguments string and by default suggests `$rom$`. This is actually a placeholder to be substituted when the get_arguments() method is called. This way you can tokenize the arugments string, add placeholders and fill it in with the details that might be ROM or game depending. The actual values you can apply depends on the scanner being used to gather the ROMS or games. Most common scenarios are of course the filepath of the ROM etc.  
+The base class implementation already has full support for reading out the arguments value from the launcher settings and applying all kinds of variable substitution rules. Of course you can completely ignore that implementation and make your own if needed, or simply extend on it. The default plugin lets the user provide a arguments string and by default suggests `$rom$`. This is actually a placeholder to be substituted when the get_arguments() method is called. This way you can tokenize the arguments string, add placeholders and fill it in with the details that might be ROM or game depending. The actual values you can apply depends on the scanner being used to gather the ROMS or games. Most common scenarios are of course the filepath of the ROM etc.  
 Here is an overview of placeholders being replaced when using the base class implementation:
 | Placeholder | Value |
 | --- | --- |
-| $apppath$ | Full path of application. e.g. c:/apps/retroarch/retroarch.exe |
-| $appbase$ | The application file path parent/directory. e.g. c:/apps/retroarch/ |
-| $rom$ | Full path to ROM file. e.g. c:/roms/mygame.zip |
-| $romfile$ | Same as $rom$ | 
-| $rompath$ | rompath | 
-| $rombase$' | rombase | 
-| $rombasenoext$' | Path to ROM without filename extension | 
-| %rom% | Same as $rom$, legacy support | 
-| %ROM% | Same as $rom$, legacy support | 
-| $romID$ | Unique database id from AKL for this ROM | 
-| $romtitle$ | Name/title as stored in AKL | 
+| \$apppath\$ | Full path of application. e.g. c:/apps/retroarch/retroarch.exe |
+| \$appbase\$ | The application file path parent/directory. e.g. c:/apps/retroarch/ |
+| \$rom\$ | Full path to ROM file. e.g. c:/roms/mygame.zip |
+| \$romfile\$ | Same as \$rom\$ | 
+| \$rompath\$ | rompath | 
+| \$rombase\$ | rombase | 
+| \$rombasenoext\$ | Path to ROM without filename extension | 
+| %rom% | Same as \$rom\$, legacy support | 
+| %ROM% | Same as \$rom\$, legacy support | 
+| \$romID\$ | Unique database id from AKL for this ROM | 
+| \$romtitle\$ | Name/title as stored in AKL | 
 
 Aside from these hardcoded placeholders it will also go through some of the data dictionaries like the launcher settings, the ROM instance and the ROM scanned data, looking for place holders in the format of *$key$* and replace those with the corresponding value.  
-So $m_year$ will be substituted with the release year set in the metadata of the ROM.
+So \$m_year\$ will be substituted with the release year set in the metadata of the ROM.
 
 **application.launch()**  
 The actual launch method in the launch class. It will call the get_application and the get_arguments methods and then get the correct executor to execute with these parameters. You can complete ignore that default implementation and directly do the action you want and skipping all the previously mentioned actions, making all the code from above obsolete.  
@@ -165,7 +166,7 @@ So if you want to do it all by yourself simply implement this method only. Howev
 ```python
 # --- Execute app ---
 self._launch_pre_exec(self.get_name(), self.execution_settings.toggle_window)
-executor.execute(application, arguments, self.execution_settings.is_non_blocking)
+executor.execute(application, *args, **kwargs)
 self._launch_post_exec(self.execution_settings.toggle_window)
 ```
 If you can make do with just setting a correct application path/value and the arguments I would recommend to leave the launch method as it is.
