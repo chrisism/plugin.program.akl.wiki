@@ -5,7 +5,7 @@
 
 ## Installing the latest released version ##
 
-You can install my [repository](https://github.com/chrisism/repository.chrisism) locally in Kodi to install the plugin from there and keep it up to date. Or follow [this link](https://github.com/chrisism/repository.chrisism/tree/master/plugin.program.AKL) 
+You can install my [repository](https://github.com/chrisism/repository.chrisism) locally in Kodi to install the plugin from there and keep it up to date. More details about how to can be found in the official [Kodi wiki pages](https://kodi.wiki/view/Add-on_manager#How_to_install_from_a_ZIP_file). Or follow [this link](https://github.com/chrisism/repository.chrisism/tree/master/plugin.program.AKL) 
 and download the ZIP file of the version you want. Use this ZIP file to install the addon in Kodi.
 
 ## Installing the latest beta version ##
