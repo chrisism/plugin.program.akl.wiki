@@ -115,5 +115,5 @@ Overview of companies/categories. (entity type categories)
 ![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/arcticzephyr_reloaded_02_systems.png)
 Overview of systems per company/category. (entity type rom collections)
 
-![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/arcticzephyr_reloaded_03_companies.png)
+![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/arcticzephyr_reloaded_03_games.png)
 Overview of games/roms per system. (ROMs in ROM Collection)
