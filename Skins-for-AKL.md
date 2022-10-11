@@ -106,3 +106,14 @@ y
 
 ## ROM
 z
+
+# Examples
+Some examples using the Arctic Zephyr Reloaded skin.
+![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/arcticzephyr_reloaded_01_companies.png)
+Overview of companies/categories. (entity type categories)
+
+![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/arcticzephyr_reloaded_02_systems.png)
+Overview of systems per company/category. (entity type rom collections)
+
+![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/arcticzephyr_reloaded_03_companies.png)
+Overview of games/roms per system. (ROMs in ROM Collection)
