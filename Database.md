@@ -12,3 +12,19 @@ This table contains all generic metadata for each entity in the application. Cat
 | developer | text | The developer/studio/company of the entity |
 | rating | integer | Number from 0-10 indicating the rating of the entity |
 | plot | text | Description of the entity |
+
+## Categories
+This table contains all category specific data. Inherits metadata
+| Column | Type | Description |
+| --- | --- | --- |
+| id | text | unique identifier |
+| name| text | Name of the category |
+| parent_id  | text | Foreign key to the parent containing this category, NULL if root |
+| metadata_id | text | Foreign key to the metadata to inherit |
+| default_icon  | text | default asset to use as icon |
+| default_fanart | text | default asset to use as fanart|
+| default_banner | text | default asset to use as banner|
+| default_poster | text | default asset to use as poster |
+| default_clearlogo | text | default asset to use as clearlogo |
+
+
