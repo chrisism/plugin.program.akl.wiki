@@ -27,4 +27,45 @@ This table contains all category specific data. Inherits metadata
 | default_poster | text | default asset to use as poster |
 | default_clearlogo | text | default asset to use as clearlogo |
 
+## ROM Collection
+This table contains all rom collection specific data. Inherits metadata
+| Column | Type | Description |
+| --- | --- | --- |
+| id | text | unique identifier |
+| name | text | Name of the collection |
+| platform | text | Platform/system of the collection |
+| box_size | text | Default box size of covers |
+| parent_id  | text | Foreign key to the parent containing this collection, NULL if root |
+| metadata_id | text | Foreign key to the metadata to inherit |
+| default_icon  | text | default asset to use as icon |
+| default_fanart | text | default asset to use as fanart|
+| default_banner | text | default asset to use as banner|
+| default_poster | text | default asset to use as poster |
+| default_controller | text | default asset to use as controller |
+| default_clearlogo | text | default asset to use as clearlogo |
+| roms_default_icon | text | default asset to use with ROMs in this collection as icon | 
+| roms_default_fanart | text | default asset to use with ROMs in this collection as fanart | 
+| roms_default_banner | text | default asset to use with ROMs in this collection as banner| 
+| roms_default_poster | text | default asset to use with ROMs in this collection as poster | 
+| roms_default_clearlogo | text | default asset to use with ROMs in this collection as clearlogo | 
 
+## ROM
+This table contains all ROM/Game specific data. Inherits metadata
+| Column | Type | Description |
+| --- | --- | --- |
+| id | text | unique identifier |
+| name | text | Name of the ROM |
+| num_of_players | integer | Local number of players supported |
+| num_of_players_online | integer | Online number of players supported |
+| esrb_rating | text | ESRB rating for this game |
+| nointro_status | text | todo |
+| pclone_status | text | todo |
+| cloneof | text | todo |
+| platform | text | Platform/system of the ROM |
+| box_size | text | Default box size of covers |
+| rom_status | text | todo |
+| is_favourite | integer | Flag indicating if this ROM is a favourite (0/1) |
+| launch_count | integer | Number of times this ROM has been launched |
+| last_launch_timestamp | timestamp| Last time this ROM was launched |
+| metadata_id | text | Foreign key to the metadata to inherit |
+| scanned_by_id | text | Foreign key to the scanner which scanned this specific ROM |
