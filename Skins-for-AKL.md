@@ -99,6 +99,19 @@ The following properties are available when accessing a Category as an list item
 | name | string/default | The name of this category |
 | title | info | The name of this category |
 | genre | info | Genre |
+| rating | info | Rating of the game (number) |
+| trailer | info | Path or url associated trailer clip |
+| year | info | Year |
+| studio | info | Studio or company name |
+| plot | info | Description of category |
+| icon | art | Icon image for category |
+| fanart| art | Fanart image for category |
+| banner| art | Bannerimage for category |
+| clearlogo| art | Clean logo image for category |
+| poster | art | Poster image for category |
+| obj_type | properties | Type key = 'CATEGORY' |
+| AEL_Content | properites | AEL compatiblity type key = 'category' |
+| num_romcollections | properties | Number of rom collections in this category |
 
 
 ## ROM Collection
