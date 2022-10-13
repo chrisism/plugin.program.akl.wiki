@@ -113,9 +113,28 @@ The following properties are available when accessing a Category as an list item
 | AEL_Content | properites | AEL compatiblity type key = 'category' |
 | num_romcollections | properties | Number of rom collections in this category |
 
-
 ## ROM Collection
-y
+The following properties are available when accessing a ROM collection as an list item:
+| Name | Type | Description |
+| --- | --- | --- |
+| id | string/default | Unique identifier for this ROM collection |
+| name | string/default | The name of this ROM collection |
+| title | info | The name of this ROM collection |
+| genre | info | Genre |
+| rating | info | Rating of the game (number) |
+| trailer | info | Path or url associated trailer clip |
+| year | info | Year |
+| studio | info | Studio or company name |
+| plot | info | Description of ROM collection |
+| icon | art | Icon image for ROM collection |
+| fanart| art | Fanart image for ROM collection |
+| banner| art | Bannerimage for ROM collection |
+| clearlogo| art | Clean logo image for ROM collection |
+| poster | art | Poster image for ROM collection |
+| obj_type | properties | Type key = 'ROMCOLLECTION' |
+| AEL_Content | properites | AEL compatiblity type key = 'launchers' |
+
+
 
 ## ROM
 z
