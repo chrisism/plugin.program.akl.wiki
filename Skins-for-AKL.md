@@ -114,7 +114,7 @@ The following properties are available when accessing a Category as an list item
 | num_romcollections | properties | Number of rom collections in this category |
 
 ## ROM Collection
-The following properties are available when accessing a ROM collection as an list item:
+The following properties are available when accessing a ROM collection as a list item:
 | Name | Type | Description |
 | --- | --- | --- |
 | id | string/default | Unique identifier for this ROM collection |
@@ -132,12 +132,41 @@ The following properties are available when accessing a ROM collection as an lis
 | clearlogo| art | Clean logo image for ROM collection |
 | poster | art | Poster image for ROM collection |
 | obj_type | properties | Type key = 'ROMCOLLECTION' |
-| AEL_Content | properites | AEL compatiblity type key = 'launchers' |
+| AEL_Content | properties | AEL compatiblity type key = 'launchers' |
 
 
 
 ## ROM
-z
+The following properties are available when accessing a ROM/Game as a list item:
+| Name | Type | Description |
+| --- | --- | --- |
+| id | string/default | Unique identifier for this ROM |
+| name | string/default | The name of this ROM |
+| title | info | The title or given name of this ROM |
+| genre | info | Genre |
+| rating | info | Rating of the game (number) |
+| trailer | info | Path or url associated trailer clip |
+| year | info | Year game was released |
+| studio | info | Studio or company name |
+| plot | info | Description of ROM collection |
+| icon | art | Icon image for ROM collection |
+| fanart| art | Fanart image for ROM collection |
+| banner| art | Bannerimage for ROM collection |
+| clearlogo| art | Clean logo image for ROM collection |
+| poster | art | Poster image for ROM collection |
+| platform | properties | The platform or system for this particular ROM |
+| nplayers | properties | The number of players supported (offline) |
+| nplayers_online | properties | The number of players supported when playing online |
+| esrb | properties | The ESRB rating |
+| boxsize | properties | Box size definition (dvd, square, wide) |
+| tags | properties | Comma separated tag values associated with this ROM |
+| obj_type | properties | Type key = 'ROM' |
+| AEL_Content | properties | AEL compatiblity type key = 'rom' |
+| AKL_InFav | properties  | *deprecated*: "InFav_True" or "InFav_False" depending on if ROM is marked as favourite |
+| AKL_MultiDisc | properties  | *deprecated*: "MultiDisc_True" or "MultiDisc_False" depending on if ROM is marked as multidisc |
+| AKL_Fav_stat | properties  | *deprecated*: "Fav_OK", "Fav_UnlinkedROM", "Fav_UnlinkedLauncher", "Fav_Broken", "Fav_None" |
+| AKL_NoIntro_stat | properties  | *deprecated* |
+| AKL_PClone_stat | properties  | *deprecated* |
 
 # Examples
 Some examples using the Arctic Zephyr Reloaded skin.
