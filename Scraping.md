@@ -1,1 +1,1 @@
-scraping
+Scraping concerns collecting metadata and assets for all of the entities in AKL. 
