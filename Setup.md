@@ -51,7 +51,7 @@ You can change metadata details like the name, year and genre for each category.
 
 Changes are saved immediately after applying the change. When you go back threw the dialogs (or press the cancel button) back to the original view, it should be updated automatically and the screen refreshed showing the applied changes.
 
-**Import/Save NFO file**
+#### Import/Save NFO file
 You can import a NFO file that contains all the needed metadata for this entity. 
 
 ### Edit assets
@@ -63,10 +63,10 @@ You can change the assets of the category, like the icon and the fanart. Dependi
 
 ![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/wiki_edit_category_assets.png)
 
-**Local assets directory**
+#### Local assets directory
 The first time that you are changing the assets, it will notice that the assets directory for this category is not yet set. The assets directory is the location on your storage where all the images or assets for this category are saved. It will ask you to configure it which lets you select a certain location on the storage where all needed directories will be created and any asset files will be stored. If not it will fall back to the default assets directories of the addon. These default directories can be set through the addon settings and by default should point to `<kodi-userdata-dir>/addondata/plugin.program.akl/asset-categories/...`.
 
-**Selecting an asset**
+#### Selecting an asset
 Once you select a type of asset to change you will get the option on how to select the asset to associate. It gives you the following options:
 - Link to local <ASSET> image  
 This will use the direct path of the file you have selected. It will *not* copy the file to your assets directory.
@@ -79,11 +79,11 @@ This will remove any previously set path for this asset.
 
 ### More options
 #### Choose default Asset/Artwork
-This option gives you to opportunity to switch asset types with eachother when being rendered for the view. In the case a skin only supports showing the Icon asset of the library item, but you want to show the clearlogo asset instead, then you can use this option to link the original clearlogo asset to the icon asset. AKL will swap the actual value or path when rendering the view.  
+This option gives you to opportunity to switch asset types with eachother when being rendered for the view. In the case a skin only supports showing the Icon asset of the library item, but you want to show the clearlogo asset instead, then you can use this option to link the original clearlogo asset to the icon asset. AKL will swap the actual value or path when rendering the view.
 #### Category status
-This shows and changes the status flag for this particular Category. When the view is rendered all library items will have a finished/unfinished status flag which points to this particular value. Depending on skin support you can filter on them or it will show a particular image on top of the icons indicating the status.  
+This shows and changes the status flag for this particular Category. When the view is rendered all library items will have a finished/unfinished status flag which points to this particular value. Depending on skin support you can filter on them or it will show a particular image on top of the icons indicating the status.
 #### Export category XML configuration
-This will export the category details to a XML file. You can use that for backing up or copying configurations between different Kodi instances.  
+This will export the category details to a XML file. You can use that for backing up or copying configurations between different Kodi instances.
 #### Delete category
 With this option you will delete the category.
 
@@ -127,7 +127,7 @@ You can change metadata details like the name, year and genre for each collectio
 
 ![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/wiki_edit_collection_metadata.png)
 
-**Import/Save NFO file**
+#### Import/Save NFO file
 You can import a NFO file that contains all the needed metadata for this entity. 
 
 ### Edit assets
@@ -142,12 +142,14 @@ You can change the assets of the collection, like the icon, banner and the fanar
 After selecting the asset to edit you will have similar steps as already described under *Selecting an asset* under Category -> Edit Assets.
 
 ### More options
-**Choose default Asset/Artwork**  
-This option gives you to opportunity to switch asset types with eachother when being rendered for the view. In the case a skin only supports showing the Icon asset of the library item, but you want to show the clearlogo asset instead, then you can use this option to link the original clearlogo asset to the icon asset. AKL will swap the actual value or path when rendering the view.  
-**ROM Collection status**  
-This shows and changes the status flag for this particular collection. When the view is rendered all library items will have a finished/unfinished status flag which points to this particular value. Depending on skin support you can filter on them or it will show a particular image on top of the icons indicating the status.  
-**Export ROM collection XML configuration**
-This will export the collection details to a XML file. You can use that for backing up or copying configurations between different Kodi instances.  
+#### Choose default Asset/Artwork
+This option gives you to opportunity to switch asset types with eachother when being rendered for the view. In the case a skin only supports showing the Icon asset of the library item, but you want to show the clearlogo asset instead, then you can use this option to link the original clearlogo asset to the icon asset. AKL will swap the actual value or path when rendering the view.
+#### ROM Collection status
+This shows and changes the status flag for this particular collection. When the view is rendered all library items will have a finished/unfinished status flag which points to this particular value. Depending on skin support you can filter on them or it will show a particular image on top of the icons indicating the status.
+#### Export ROM collection XML configuration
+This will export the collection details to a XML file. You can use that for backing up or copying configurations between different Kodi instances.
+#### Delete ROM collection
+Deletes this particular ROM collection. Will **not** delete any of scanned files/ROMS.
 
 # Standalone ROMs/Games/Apps
 Although AKL is primarily based on creating collections of games to be used by an emulator application, it does support launching or executing a singular application. You can create a standalone ROM which has the same benefits as a ROM collection but only creates a single library item, does not have file scanning abilities but does support associating launchers to execute a certain application or game when opening that library item.
