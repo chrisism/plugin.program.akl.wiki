@@ -88,9 +88,6 @@ This will export the category details to a XML file. You can use that for backin
 ## Delete category
 With this option you will delete the category.
 
-### Edit metadata
-todo
-
 # ROM Collections
 ROM Collections is as the name already implies a collection of ROMs or games within AKL. You can compose the collection by using one or multiple scanners or you can import or reference existing ROMs/games from other collections. The ability to associate multiple scanners to your collection makes it possible to have diverse collections. You can associate different sources or file directories with your collections, but treat the contents as one set.   Just like the category the collection also has a range of metadata and assets to give the collection more detail. Associate one or multiple launchers to your collection to make the ROMs or games in the collection executable with those launchers.  
 You can create ROM collections based on a certain console or you might want collections based on a popular franchise. The choice is yours.
@@ -119,6 +116,31 @@ Open AKL and navigate to the location where you like to add the new ROM Collecti
 ## Edit ROM Collection
 Each of the entities or library items in AKL has certain metadata and assets associated. These can be changed after creation the give all the needed details about each entity. Depending on the kodi skin it will be displayed in a certain way on your screen. In the case of ROM collections you can also apply launchers and scanners to further complete your collection.  
 Go to the collection and open up the context menu to be able to change all the details.
+
+![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/wiki_edit_collection.png)
+
+### Edit metadata
+You can change metadata details like the name, year and genre for each collection. Follow these steps.
+1. Go to the collection you like to edit and open up the context menu.
+2. Choose "Edit ROM collection".
+3. Choose "Edit Metadata ...".
+4. Choose which metadata to edit.
+
+![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/wiki_edit_collection_metadata.png)
+
+**Import/Save NFO file**
+You can import a NFO file that contains all the needed metadata for this entity. 
+
+### Edit assets
+You can change the assets of the collection, like the icon, banner and the fanart. Depending on the support by the skin, you can view all of these assets when you select or hover on this particular collection. Follow these steps to change the assets.
+1. Go to the collection you like to edit and open up the context menu.
+2. Choose "Edit ROM collection".
+3. Choose "Edit Assets/Artwork ...".
+4. Choose which asset to edit.
+
+![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/wiki_edit_collection_assets.png)
+
+After selecting the asset to edit you will have similar steps as already described under *Selecting an asset* under Category -> Edit Assets.
 
 # Standalone ROMs/Games/Apps
 Although AKL is primarily based on creating collections of games to be used by an emulator application, it does support launching or executing a singular application. You can create a standalone ROM which has the same benefits as a ROM collection but only creates a single library item, does not have file scanning abilities but does support associating launchers to execute a certain application or game when opening that library item.
