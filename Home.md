@@ -3,6 +3,8 @@ Advanced Kodi Launcher or AKL in short is another iteration of the launcher addo
 It is a modulair build with support for many plugins to either launch, scan or scrape ROMs and games from your favourite source.
 Plugins are available for scanning your ROMs from different locations on your disks or from online sources like your steam library. There is support for scrapping ROM metadata and artwork from local disks or many different sources online. Also you can do ROM auditing for No-Intro ROMs using No-Intro or Redump XML DAT files (WiP). Of course, simply launching games with your favorite emulator or application is supported.
 
+![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/icon.png)
+
 | Release | Status |
 |----|----|
 | Stable | [![Build Status](https://dev.azure.com/jnpro/AKL/_apis/build/status/plugin.program.akl?branchName=master)](https://dev.azure.com/jnpro/AKL/_build/latest?definitionId=5&branchName=master) | 

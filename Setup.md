@@ -32,7 +32,22 @@ Open AKL and navigate to the location where you like to add the new category.
 3. Enter the name of the category
 4. AKL will process your input and render the new views. Once completed it will update your screen and you can find your newly create category. 
 
+The result:
+![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/wiki_new_category.png)
+
 ## Update category
+Each of the entities or library items in AKL has certain metadata and assets associated. These can be changed after creation the give all the needed details about each entity. Depending on the kodi skin it will be displayed in a certain way on your screen. Go to the category and open up the context menu to be able to change all the details.
+
+![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/wiki_edit_category.png)
+
+### Edit metadata
+You can change metadata details like the name, year and genre for each category. Follow these steps.
+1. Go to the category you like to edit and open up the context menu.
+2. Choose "Edit category"
+3. Choose "Edit Metadata ..."
+4. Choose which metadata to edit
+
+![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/wiki_edit_category_metadata.png)
 
 ## Delete category
 
