@@ -29,7 +29,7 @@ In the case of the *Consoles* category we add an extra layer of categories for e
 Open AKL and navigate to the location where you like to add the new category. 
 1. Open up the context menu and choose "Add new Category".
 2. Choose either to create the category at the location you are at or under the library item you are currently on.
-3. Enter the name of the category
+3. Enter the name of the category.
 4. AKL will process your input and render the new views. Once completed it will update your screen and you can find your newly create category. 
 
 The result:
@@ -43,36 +43,53 @@ Each of the entities or library items in AKL has certain metadata and assets ass
 ### Edit metadata
 You can change metadata details like the name, year and genre for each category. Follow these steps.
 1. Go to the category you like to edit and open up the context menu.
-2. Choose "Edit category"
-3. Choose "Edit Metadata ..."
-4. Choose which metadata to edit
+2. Choose "Edit category".
+3. Choose "Edit Metadata ...".
+4. Choose which metadata to edit.
 
 ![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/wiki_edit_category_metadata.png)
 
 Changes are saved immediately after applying the change. When you go back threw the dialogs (or press the cancel button) back to the original view, it should be updated automatically and the screen refreshed showing the applied changes.
 
+**Import/Save NFO file**
+You can import a NFO file that contains all the needed metadata for this entity. 
+
 ### Edit assets
 You can change the assets of the category, like the icon and the fanart. Depending on the support by the skin, you can view all of these assets when you select or hover on this particular category. Follow these steps to change the assets.
 1. Go to the category you like to edit and open up the context menu.
-2. Choose "Edit category"
-3. Choose "Edit Assets ..."
-4. Choose which asset to edit
+2. Choose "Edit category".
+3. Choose "Edit Assets ...".
+4. Choose which asset to edit.
 
 ![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/wiki_edit_category_assets.png)
 
 **Local assets directory**
-The first time that you are changing the assets, it will notice that the assets directory for this category is not yet set. The assets directory is the location on your storage where all the images or assets for this category is saved. It will ask you to configure it which lets you select a certain location on the storage where all needed directories will be created and any asset files will be stored. If not it will fall back to the default assets directories of the addon. These default directories can be set through the addon settings and by default should point to `<kodi-userdata-dir>/addondata/plugin.program.akl/asset-categories/...`.
+The first time that you are changing the assets, it will notice that the assets directory for this category is not yet set. The assets directory is the location on your storage where all the images or assets for this category are saved. It will ask you to configure it which lets you select a certain location on the storage where all needed directories will be created and any asset files will be stored. If not it will fall back to the default assets directories of the addon. These default directories can be set through the addon settings and by default should point to `<kodi-userdata-dir>/addondata/plugin.program.akl/asset-categories/...`.
 
 **Selecting an asset**
 Once you select a type of asset to change you will get the option on how to select the asset to associate. It gives you the following options:
 - Link to local <ASSET> image  
 This will use the direct path of the file you have selected. It will *not* copy the file to your assets directory.
-- Import local <ASSET> (copy and rename)
+- Import local <ASSET> (copy and rename)  
 This *will* copy the file to your assets directory and use the path from there.
 - Unset artwork/asset  
 This will remove any previously set path for this asset.
 
+![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/wiki_edit_category_asset_select.png)
+
+### More options
+**Choose default Asset/Artwork**  
+This option gives you to opportunity to switch asset types with eachother when being rendered for the view. In the case a skin only supports showing the Icon asset of the library item, but you want to show the clearlogo asset instead, then you can use this option to link the original clearlogo asset to the icon asset. AKL will swap the actual value or path when rendering the view.  
+**Category status**  
+This shows and changes the status flag for this particular Category. When the view is rendered all library items will have a finished/unfinished status flag which points to this particular value. Depending on skin support you can filter on them or it will show a particular image on top of the icons indicating the status.  
+**Export category XML configuration**
+This will export the category details to a XML file. You can use that for backing up or copying configurations between different Kodi instances.  
+
 ## Delete category
+With this option you will delete the category.
+
+### Edit metadata
+todo
 
 # ROM Collections
 ROM Collections is as the name already implies a collection of ROMs or games within AKL. You can compose the collection by using one or multiple scanners or you can import or reference existing ROMs/games from other collections. The ability to associate multiple scanners to your collection makes it possible to have diverse collections. You can associate different sources or file directories with your collections, but treat the contents as one set.   Just like the category the collection also has a range of metadata and assets to give the collection more detail. Associate one or multiple launchers to your collection to make the ROMs or games in the collection executable with those launchers.  
@@ -89,6 +106,19 @@ You can create ROM collections based on a certain console or you might want coll
     |      |  - NES
     |      |  - SNES
 ```
+
+## Create new ROM Collection
+Open AKL and navigate to the location where you like to add the new ROM Collection. 
+1. Open up the context menu and choose "Add new ROM collection".
+2. Choose either to create the collection at the location you are at or under the library item you are currently on.
+4. Choose the platform of the collection.
+4. Enter the name of the collection.
+5. Select assets/artwork directory. (This is the location on your storage where all the images or assets for this collection are saved).
+6. AKL will process your input and render the new views. Once completed it will update your screen and you can find your newly create collection.
+
+## Edit ROM Collection
+Each of the entities or library items in AKL has certain metadata and assets associated. These can be changed after creation the give all the needed details about each entity. Depending on the kodi skin it will be displayed in a certain way on your screen. In the case of ROM collections you can also apply launchers and scanners to further complete your collection.  
+Go to the collection and open up the context menu to be able to change all the details.
 
 # Standalone ROMs/Games/Apps
 Although AKL is primarily based on creating collections of games to be used by an emulator application, it does support launching or executing a singular application. You can create a standalone ROM which has the same benefits as a ROM collection but only creates a single library item, does not have file scanning abilities but does support associating launchers to execute a certain application or game when opening that library item.
