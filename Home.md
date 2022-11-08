@@ -14,6 +14,17 @@ Plugins are available for scanning your ROMs from different locations on your di
 1. [Installation](https://github.com/chrisism/plugin.program.akl/wiki/Installation)
 2. [Setup](https://github.com/chrisism/plugin.program.akl/wiki/Setup)
 
+## The basics elements
+1. [Categories](https://github.com/chrisism/plugin.program.akl/wiki/Category)
+2. [ROM Collections](https://github.com/chrisism/plugin.program.akl/wiki/ROM-Collection)
+3. [Standalone ROMs](https://github.com/chrisism/plugin.program.akl/wiki/Standalone-ROM)
+4. [ROMs](https://github.com/chrisism/plugin.program.akl/wiki/ROM) 
+
+## The possiblities
+1. [Scan for games/ROMs](https://github.com/chrisism/plugin.program.akl/wiki/Scanning)
+2. [Scrape for metadata and assets](https://github.com/chrisism/plugin.program.akl/wiki/Scraping)
+3. [Launch your games and apps](https://github.com/chrisism/plugin.program.akl/wiki/Launching)
+
 ## Going further
 1. [Extend AKL](https://github.com/chrisism/plugin.program.akl/wiki/Extend-AKL)
 2. [Custom AKL plugin](https://github.com/chrisism/plugin.program.akl/wiki/Custom-AKL-plugin)
