@@ -49,6 +49,29 @@ You can change metadata details like the name, year and genre for each category.
 
 ![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/wiki_edit_category_metadata.png)
 
+Changes are saved immediately after applying the change. When you go back threw the dialogs (or press the cancel button) back to the original view, it should be updated automatically and the screen refreshed showing the applied changes.
+
+### Edit assets
+You can change the assets of the category, like the icon and the fanart. Depending on the support by the skin, you can view all of these assets when you select or hover on this particular category. Follow these steps to change the assets.
+1. Go to the category you like to edit and open up the context menu.
+2. Choose "Edit category"
+3. Choose "Edit Assets ..."
+4. Choose which asset to edit
+
+![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/wiki_edit_category_assets.png)
+
+**Local assets directory**
+The first time that you are changing the assets, it will notice that the assets directory for this category is not yet set. The assets directory is the location on your storage where all the images or assets for this category is saved. It will ask you to configure it which lets you select a certain location on the storage where all needed directories will be created and any asset files will be stored. If not it will fall back to the default assets directories of the addon. These default directories can be set through the addon settings and by default should point to `<kodi-userdata-dir>/addondata/plugin.program.akl/asset-categories/...`.
+
+**Selecting an asset**
+Once you select a type of asset to change you will get the option on how to select the asset to associate. It gives you the following options:
+- Link to local <ASSET> image  
+This will use the direct path of the file you have selected. It will *not* copy the file to your assets directory.
+- Import local <ASSET> (copy and rename)
+This *will* copy the file to your assets directory and use the path from there.
+- Unset artwork/asset  
+This will remove any previously set path for this asset.
+
 ## Delete category
 
 # ROM Collections
