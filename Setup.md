@@ -36,6 +36,21 @@ Open AKL and navigate to the location where you like to add the new category.
 ROM Collections is as the name already implies a collection of ROMs or games within AKL. You can compose the collection by using one or multiple scanners or you can import or reference existing ROMs/games from other collections. The ability to associate multiple scanners to your collection makes it possible to have diverse collections. You can associate different sources or file directories with your collections, but treat the contents as one set.   Just like the category the collection also has a range of metadata and assets to give the collection more detail. Associate one or multiple launchers to your collection to make the ROMs or games in the collection executable with those launchers.  
 You can create ROM collections based on a certain console or you might want collections based on a popular franchise. The choice is yours.
 
+```bash
+- ROOT
+    |   
+    | - Franchises  
+    |      |  - Sonic   
+    |      |  - Mario   
+    |  
+    | - Nintendo
+    |      |  - NES
+    |      |  - SNES
+```
+
+# Standalone ROMs/Games/Apps
+Although AKL is primarily based on creating collections of games to be used by an emulator application, it does support launching or executing a singular application. You can create a standalone ROM which has the same benefits as a ROM collection but only creates a single library item, does not have file scanning abilities but does support associating launchers to execute a certain application or game when opening that library item.
+
 # ROMs
 The ROM is the entity that references a specific game or ROM file. It is a launchable item and can not contain child items. 
 
