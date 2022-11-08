@@ -61,8 +61,8 @@ This shows and changes the status flag for this particular collection. When the 
 This will export the collection details to a XML file. You can use that for backing up or copying configurations between different Kodi instances.
 ### Delete ROM collection
 Deletes this particular ROM collection. Will **not** delete any of scanned files/ROMS.
-## Add new Launcher
-With this menu option you can associate a new launcher with this collection. The launcher is the actual application or script that will be executed once you select a ROM in this collection. For more details read the paragraph about **Launching** further below.
+### Add new Launcher
+With this menu option you can associate a new launcher with this collection. The launcher is the actual application or script that will be executed once you select a ROM in this collection. For more details read the page about **[Launching](https://github.com/chrisism/plugin.program.akl/wiki/Launching)**.
 
 # Setting up collections
 Wintermute0110 has a some good documentation about setting up certain emulator configurations.

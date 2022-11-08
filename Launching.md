@@ -1,1 +1,11 @@
-launc
+Launchers are the plugins that execute a separate application or service with a given ROM or game entity. You can create launchers of your favourite emulators or online services to open and execute one of your ROMs or games. Launchers can be associated with either collections, standalone ROMs or ROMs within a collection. This will give you a wide range of possibilities and flexibility on how to launch a certain game.
+
+# Multiple launchers per ROM
+With AKL you have the opportunity to associate not just one, but multiple launchers with your ROM. In the case that a ROM has multiple launchers associated it will provide you with a selection list dialog when opening the ROM. You can then choose the launcher to actually execute the ROM with.  
+Launchers are inherited from the parent. When you add a launcher to the ROM collection, each ROM in that collection will then use that launcher to execute the ROM. In the case you add a launcher on both the collection level as the ROM instance level, you can choose between them when executing that particular ROM. It is also possible to not add a launcher on collection level, but only on ROM level. 
+
+# Adding a default launcher
+Although you can add different types of launchers by installing AKL plugins the most common way is by adding a default launcher from the [Default AKL plugin](https://github.com/chrisism/script.akl.defaults).
+
+# Create your own
+Missing out on certain launching capabilities? You can try to create your own launcher plugin. Read more about this at [Extending AKL](https://github.com/chrisism/plugin.program.akl/wiki/Extend-AKL).
