@@ -78,14 +78,13 @@ This will remove any previously set path for this asset.
 ![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/wiki_edit_category_asset_select.png)
 
 ### More options
-**Choose default Asset/Artwork**  
+#### Choose default Asset/Artwork
 This option gives you to opportunity to switch asset types with eachother when being rendered for the view. In the case a skin only supports showing the Icon asset of the library item, but you want to show the clearlogo asset instead, then you can use this option to link the original clearlogo asset to the icon asset. AKL will swap the actual value or path when rendering the view.  
-**Category status**  
+#### Category status
 This shows and changes the status flag for this particular Category. When the view is rendered all library items will have a finished/unfinished status flag which points to this particular value. Depending on skin support you can filter on them or it will show a particular image on top of the icons indicating the status.  
-**Export category XML configuration**
+#### Export category XML configuration
 This will export the category details to a XML file. You can use that for backing up or copying configurations between different Kodi instances.  
-
-## Delete category
+#### Delete category
 With this option you will delete the category.
 
 # ROM Collections
@@ -141,6 +140,14 @@ You can change the assets of the collection, like the icon, banner and the fanar
 ![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/wiki_edit_collection_assets.png)
 
 After selecting the asset to edit you will have similar steps as already described under *Selecting an asset* under Category -> Edit Assets.
+
+### More options
+**Choose default Asset/Artwork**  
+This option gives you to opportunity to switch asset types with eachother when being rendered for the view. In the case a skin only supports showing the Icon asset of the library item, but you want to show the clearlogo asset instead, then you can use this option to link the original clearlogo asset to the icon asset. AKL will swap the actual value or path when rendering the view.  
+**ROM Collection status**  
+This shows and changes the status flag for this particular collection. When the view is rendered all library items will have a finished/unfinished status flag which points to this particular value. Depending on skin support you can filter on them or it will show a particular image on top of the icons indicating the status.  
+**Export ROM collection XML configuration**
+This will export the collection details to a XML file. You can use that for backing up or copying configurations between different Kodi instances.  
 
 # Standalone ROMs/Games/Apps
 Although AKL is primarily based on creating collections of games to be used by an emulator application, it does support launching or executing a singular application. You can create a standalone ROM which has the same benefits as a ROM collection but only creates a single library item, does not have file scanning abilities but does support associating launchers to execute a certain application or game when opening that library item.
