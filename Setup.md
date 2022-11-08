@@ -26,7 +26,11 @@ In the case of the *Consoles* category we add an extra layer of categories for e
 ```
 
 ## Create new category
-Open AKL and navigate to the location where you like to add the new category.
+Open AKL and navigate to the location where you like to add the new category. 
+1. Open up the context menu and choose "Add new Category".
+2. Choose either to create the category at the location you are at or under the library item you are currently on.
+3. Enter the name of the category
+4. AKL will process your input and render the new views. Once completed it will update your screen and you can find your newly create category. 
 
 ## Update category
 
