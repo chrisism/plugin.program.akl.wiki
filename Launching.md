@@ -7,5 +7,12 @@ Launchers are inherited from the parent. When you add a launcher to the ROM coll
 # Adding a default launcher
 Although you can add different types of launchers by installing AKL plugins the most common way is by adding a default launcher from the [Default AKL plugin](https://github.com/chrisism/script.akl.defaults).
 
+![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/wiki_add_launcher.png)
+
+# Managing your launchers
+
+![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/wiki_edit_launcher.png)
+![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/wiki_edit_launcher_options.png)
+
 # Create your own
 Missing out on certain launching capabilities? You can try to create your own launcher plugin. Read more about this at [Extending AKL](https://github.com/chrisism/plugin.program.akl/wiki/Extend-AKL).
