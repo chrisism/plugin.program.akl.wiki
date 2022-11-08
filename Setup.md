@@ -150,20 +150,23 @@ This shows and changes the status flag for this particular collection. When the 
 This will export the collection details to a XML file. You can use that for backing up or copying configurations between different Kodi instances.
 #### Delete ROM collection
 Deletes this particular ROM collection. Will **not** delete any of scanned files/ROMS.
+### Add new Launcher
+With this menu option you can associate a new launcher with this collection. The launcher is the actual application or script that will be executed once you select a ROM in this collection. For more details read the paragraph about **Launching** further below.
 
 # Standalone ROMs/Games/Apps
-Although AKL is primarily based on creating collections of games to be used by an emulator application, it does support launching or executing a singular application. You can create a standalone ROM which has the same benefits as a ROM collection but only creates a single library item, does not have file scanning abilities but does support associating launchers to execute a certain application or game when opening that library item.
+Although AKL is primarily based on creating collections of games to be used by an emulator application, it does support launching or executing a singular application. You can create a standalone ROM which has the same benefits as a ROM collection but only creates a single library item, does not have file scanning abilities but does support associating launchers to execute a certain application or game when opening that library item. When creating the standalone ROM it will ask you if it is filebased. If you choose yes you can select the particular file and it will use its name as the title/name of this entity.  
+Information about all of the capabilities and options of the standalone ROM can be found below under the capabilities of a ROM entity.
 
 # ROMs
-The ROM is the entity that references a specific game or ROM file. It is a launchable item and can not contain child items. 
+The ROM is the entity that references a specific game or ROM file. It is a launchable item and can not contain child items. Just like the other entities a ROM can have metadata and assets. In the case of the ROM entity, it has far more applicable metadata and assets compared to the other entities. Applying all these metadata values and assets works similar to applying them on a Category or Collection entity.
 
-# Scan
+# Scanning
 Scanning is the process of collecting games or ROMs from a specific source and adding them to a ROM Collection. This can be a file scanner that looks up files with certain extensions or an online scanner that reads out certain online accounts or storages.
 
-# Scrape
+# Scraping
 Scraping concerns collecting metadata and assets for all of the entities in AKL. 
 
-# Launch
+# Launching
 Launchers are the plugins that execute a separate application or service with a given ROM or game entity. You can create launchers of your favourite emulators or online services to open and execute one of your ROMs or games.
 
 # Setting up collections
