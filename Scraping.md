@@ -1,5 +1,21 @@
 Scraping concerns collecting metadata and assets for all of the entities in AKL. 
 
+### Categories asset labels ###
+
+ * `thumb = DefaultFolder.png` is the default for categories.
+
+ * Trailer is an asset, however label is set with `setInfo()` instead of `setArt()`.
+
+| Asset name  | AEL name    | `setArt()`   | `setInfo()`   | Infolabel                        |
+|-------------|-------------|--------------|---------------|----------------------------------|
+| Icon        | s_icon      | icon         |               | `$INFO[ListItem.Icon]`           |
+| Fanart      | s_fanart    | fanart       |               | `$INFO[ListItem.Fanart]`         |
+| Banner      | s_banner    | banner       |               | `$INFO[ListItem.Art(banner)]`    |
+| Flyer       | s_flyer     | poster       |               | `$INFO[ListItem.Art(poster)]`    |
+| Clearlogo   | s_clearlogo | clearlogo    |               | `$INFO[ListItem.Art(clearlogo)]` |
+| Trailer     | s_trailer   |              | trailer       | `$INFO[ListItem.trailer]`        |
+| Extrafanart | extrafanart | extrafanart1 |               | `Not implemented yet`            |
+| Extrafanart | extrafanart | extrafanart2 |               | `Not implemented yet`            |
 
 ### ROMs asset labels ###
 
