@@ -3,10 +3,14 @@
 - Retroplayer in Kodi / Emulators / supported gamesources (Steam / Nvidia Gamestream)
 - Games / ROMs
 
+## Download repository ##
+Download the zip files below and install them in Kodi to have direct access to my repositories and latest releases.
+- **Stable versions** [https://github.com/chrisism/repository.chrisism/raw/master/repository/repository.chrisism/repository.chrisism-1.1.0.zip](https://github.com/chrisism/repository.chrisism/raw/master/repository/repository.chrisism/repository.chrisism-1.1.0.zip)
+- **Beta versions** [https://github.com/chrisism/repository.chrisism.dev/raw/main/repository/repository.chrisism.dev/repository.chrisism.dev-1.0.2.zip](https://github.com/chrisism/repository.chrisism.dev/raw/main/repository/repository.chrisism.dev/repository.chrisism.dev-1.0.2.zip)
+
 ## Installing the latest released version ##
 
-You can install my [repository](https://github.com/chrisism/repository.chrisism) locally in Kodi to install the plugin from there and keep it up to date. More details about how to can be found in the official [Kodi wiki pages](https://kodi.wiki/view/Add-on_manager#How_to_install_from_a_ZIP_file). Or follow [this link](https://github.com/chrisism/repository.chrisism/tree/master/plugin.program.AKL) 
-and download the ZIP file of the version you want. Use this ZIP file to install the addon in Kodi.
+You can install my [repository](https://github.com/chrisism/repository.chrisism) locally in Kodi to install the plugin from there and keep it up to date. More details about how to can be found in the official [Kodi wiki pages](https://kodi.wiki/view/Add-on_manager#How_to_install_from_a_ZIP_file). Or download the zip files separate and use the ZIP file to install the addon in Kodi.
 
 ## Installing the latest beta version ##
 Release candidates and beta versions can be found on the [dev repository](https://github.com/chrisism/repository.chrisism.dev). Simply collect the version you like from there.  
