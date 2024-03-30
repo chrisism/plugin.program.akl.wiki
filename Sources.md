@@ -1,0 +1,1 @@
+Sources are either (disk) locations or (online) services where you have your games or ROMs.
