@@ -1,6 +1,6 @@
 ## Prerequisites
 - Kodi installation on your favourite platform.
-- Retroplayer in Kodi / Emulators / supported gamesources (Steam / Nvidia Gamestream)
+- Retroplayer in Kodi / Emulators (Retroarch etc.) / supported gamesources (Steam / Moonlight - Sunshine / Nvidia Gamestream)
 - Games / ROMs
 
 ## Download repository ##
