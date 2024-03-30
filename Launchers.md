@@ -1,4 +1,4 @@
-Launchers are the plugins that execute a separate application or service with a given ROM or game entity. You can create launchers of your favourite emulators or online services to open and execute one of your ROMs or games. Launchers can be associated with either collections, standalone ROMs or ROMs within a collection. This will give you a wide range of possibilities and flexibility on how to launch a certain game.
+Launchers are the plugins that execute a separate application or service with a given ROM or game entity. You can create launchers of your favourite emulators or online services to open and execute one of your ROMs or games. Launchers can be associated with either sources, collections, standalone ROMs or ROMs within a collection. This will give you a wide range of possibilities and flexibility on how to launch a certain game.
 
 # Multiple launchers per ROM
 With AKL you have the opportunity to associate not just one, but multiple launchers with your ROM. In the case that a ROM has multiple launchers associated it will provide you with a selection list dialog when opening the ROM. You can then choose the launcher to actually execute the ROM with.  
