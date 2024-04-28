@@ -1,5 +1,5 @@
 
-ROM Collections is as the name already implies a collection of ROMs or games within AKL. You can compose the collection by using one or multiple scanners or you can import or reference existing ROMs/games from other collections. The ability to associate multiple scanners to your collection makes it possible to have diverse collections. You can associate different sources or file directories with your collections, but treat the contents as one set.   Just like the category the collection also has a range of metadata and assets to give the collection more detail. Associate one or multiple launchers to your collection to make the ROMs or games in the collection executable with those launchers.  
+ROM Collections is as the name already implies a collection of ROMs or games within AKL. You can compose the collection by using one or multiple import rules connected to sources or you can manually import or reference existing ROMs/games from other collections and sources. The ability to associate multiple import rules to your collection makes it possible to have diverse collections. You can associate different sources with your collections, but treat the contents as one set. Or you can make an import rule that only looks for specfic type of games over all sources available.   Just like the category the collection also has a range of metadata and assets to give the collection more detail. Associate one or multiple launchers to your collection to make the ROMs or games in the collection executable with those launchers, or dont add any to use the ones associated on a source/ROM level.  
 You can create ROM collections based on a certain console or you might want collections based on a popular franchise. The choice is yours.
 
 ```bash
@@ -8,6 +8,7 @@ You can create ROM collections based on a certain console or you might want coll
     | - Franchises  
     |      |  - Sonic   
     |      |  - Mario   
+    |      |  - Call of duty   
     |  
     | - Nintendo
     |      |  - NES
@@ -15,16 +16,15 @@ You can create ROM collections based on a certain console or you might want coll
 ```
 
 # Create new ROM Collection
-Open AKL and navigate to the location where you like to add the new ROM Collection. 
-1. Open up the context menu and choose "Add new ROM collection".
+Open AKL and navigate to the location where you like to add the new ROM Collection (in the root or under any Category). 
+1. Open up the context menu, choose "Add" and choose "ROM collection".
 2. Choose either to create the collection at the location you are at or under the library item you are currently on.
 4. Choose the platform of the collection.
 4. Enter the name of the collection.
-5. Select assets/artwork directory. (This is the location on your storage where all the images or assets for this collection are saved).
-6. AKL will process your input and render the new views. Once completed it will update your screen and you can find your newly create collection.
+5. AKL will process your input and render the new views. Once completed it will update your screen and you can find your newly create collection.
 
 # Edit ROM Collection
-Each of the entities or library items in AKL has certain metadata and assets associated. These can be changed after creation the give all the needed details about each entity. Depending on the kodi skin it will be displayed in a certain way on your screen. In the case of ROM collections you can also apply launchers and scanners to further complete your collection.  
+Each of the entities or library items in AKL has certain metadata and assets associated. These can be changed after creation the give all the needed details about each entity. Depending on the kodi skin it will be displayed in a certain way on your screen. In the case of ROM collections you can also apply launchers to further complete your collection.  
 Go to the collection and open up the context menu to be able to change all the details.
 
 ![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/wiki_edit_collection.png)
