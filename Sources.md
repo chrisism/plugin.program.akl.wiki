@@ -1,4 +1,5 @@
 Sources are either (disk) locations or (online) services where you have your games or ROMs. You can add multiple sources to build up a vast library of games/ROMs in AKL. 
+When starting with AKL, this will be the first thing to do. Setting up a location where the games or ROMs can be found.
 
 You can go to the Source item on the main page of AKL to view the complete collection of Sources currently created. If you open up the context menu anywhere in AKL you can select the **Add** option and choose **Source** to add a new source to your library. Make sure you install the AKL plugins for the scanner types you need on beforehand. 
 
