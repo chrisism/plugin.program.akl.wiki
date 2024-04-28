@@ -1,1 +1,18 @@
-Sources are either (disk) locations or (online) services where you have your games or ROMs.
+Sources are either (disk) locations or (online) services where you have your games or ROMs. You can add multiple sources to build up a vast library of games/ROMs in AKL. 
+
+You can go to the Source item on the main page of AKL to view the complete collection of Sources currently created. If you open up the context menu anywhere in AKL you can select the **Add** option and choose **Source** to add a new source to your library. Make sure you install the AKL plugins for the scanner types you need on beforehand. 
+
+### Scanner
+Each source location is associated with a scanner. Scanning is the process of collecting games or ROMs from a specific source and adding them to the Source in AKL. This can be a file scanner that looks up files with certain extensions or an online scanner that reads out certain online accounts or storages.
+If you open up the context menu for a specific source, you will always have the option to *Scan for new ROMs* to add more ROMs into AKL.
+
+### Steps when adding a new Source:
+- Choose scanner
+- Select game platform
+- Enter name for the source
+- Select asset/artwork directory
+- Scanner type specific step (configuration for scanner)
+- Option to scan directly after creating the source
+
+### Asset/artwork directory
+During creating a new source you will be asked to choose an asset/artwork directory. In that particular location AKL will create new sub directories for each asset type. This will be a default location where artwork is stored for the games or ROMs in this specific source. When running a scraper on your source it will store downloaded artwork in those directories.
