@@ -24,4 +24,4 @@ You can change the assets of the ROM, like the icon, banner, box-front and the f
 
 ![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/wiki_edit_rom_assets.png)
 
-From the main context menu for a ROM and for each Asset type in Edit assets, you have the option to _Scrape_ ROMs. This means collection metadata and assets from other sources (either online or offline). Read more about [Scraping](https://kodi.wiki/view/Scraping).
+From the main context menu for a ROM and for each Asset type in Edit assets, you have the option to _Scrape_ ROMs. This means collection metadata and assets from other sources (either online or offline). Read more about [Scraping](https://github.com/chrisism/plugin.program.akl/wiki/Scraping).
