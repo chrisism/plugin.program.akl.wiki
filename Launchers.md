@@ -6,11 +6,14 @@ Launchers are inherited from the parent. When you add a launcher to the ROM coll
 
 # Creating a new launcher
 In the main list view of AKL there is an option to open up an overview of all available launchers in AKL. Adding a new launcher to this collection can be done from any list in AKL. Simply open up the context menu and choose **Add**. After that you select the option _Launcher_ in the new dialog. You then have the option to select the launcher plugin to use.
+![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/wiki_add_launcher_type.png)
 
-# Adding a default launcher
-Although you can add different types of launchers by installing AKL plugins the most common way is by adding a default launcher from the [Default AKL plugin](https://github.com/chrisism/script.akl.defaults).
+Next you can insert the name for the new launcher. Once created it will always be shown with this name in all lists and dialogs.  
+After entering the name it will start up the plugin specific configuration options. Depending on the launcher plugin type you have selected before it will show different steps to configure the launcher.  
+In case of the standard _App launcher_ from the [Default AKL plugin](https://github.com/chrisism/script.akl.defaults) you will have the option to select the way it will launch the ROMs or games.
+![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/wiki_add_launcher_execute.png)
 
-![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/wiki_add_launcher.png)
+The default option is "Use a specific application to launch" which is normal for when using an emulator app and launching ROM files. In case that you have a standalone ROM or a collection of .lnk / .bat / .exe files that can execute by themselves, you should choose the other option "Directly execute the file itself".  
 
 # Managing your launchers
 
