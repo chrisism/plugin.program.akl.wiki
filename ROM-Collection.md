@@ -1,5 +1,5 @@
 
-ROM Collections is as the name already implies a collection of ROMs or games within AKL. You can compose the collection by using one or multiple import rules connected to sources or you can manually import or reference existing ROMs/games from other collections and sources. The ability to associate multiple import rules to your collection makes it possible to have diverse collections. You can associate different sources with your collections, but treat the contents as one set. Or you can make an import rule that only looks for specfic type of games over all sources available.   Just like the category the collection also has a range of metadata and assets to give the collection more detail. Associate one or multiple launchers to your collection to make the ROMs or games in the collection executable with those launchers, or dont add any to use the ones associated on a source/ROM level.  
+ROM Collections is as the name already implies a collection of ROMs or games within AKL. You can compose the collection by using one or multiple import rules connected to sources or you can manually import or reference existing ROMs/games from other collections and sources. The ability to associate multiple import rules to your collection makes it possible to have diverse collections. You can associate different sources with your collections, but treat the contents as one set. Or you can make an import rule that only looks for specfic type of games over all sources available. Collections with import rules might be considered similar to using _Playlists_ in Kodi for other media.   Just like the category the collection also has a range of metadata and assets to give the collection more detail. Associate one or multiple launchers to your collection to make the ROMs or games in the collection executable with those launchers, or dont add any to use the ones associated on a source/ROM level.  
 You can create ROM collections based on a certain console or you might want collections based on a popular franchise. The choice is yours.
 
 ```bash
@@ -22,6 +22,11 @@ Open AKL and navigate to the location where you like to add the new ROM Collecti
 4. Choose the platform of the collection.
 4. Enter the name of the collection.
 5. AKL will process your input and render the new views. Once completed it will update your screen and you can find your newly create collection.
+
+# Import ROMs
+Open up the context menu of a ROM collection and you can either _edit_ the collection or directly import ROMs using the configured import rules.
+![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/wiki_collection_contextmenu.png)
+If no rules configured then no import actions are executed. To configure them, go to _Edit_ and then _Manage ROMs_.
 
 # Edit ROM Collection
 Each of the entities or library items in AKL has certain metadata and assets associated. These can be changed after creation the give all the needed details about each entity. Depending on the kodi skin it will be displayed in a certain way on your screen. In the case of ROM collections you can also apply launchers to further complete your collection.  
@@ -62,7 +67,7 @@ This will export the collection details to a XML file. You can use that for back
 ### Delete ROM collection
 Deletes this particular ROM collection. Will **not** delete any of scanned files/ROMS.
 ### Add new Launcher
-With this menu option you can associate a new launcher with this collection. The launcher is the actual application or script that will be executed once you select a ROM in this collection. For more details read the page about **[Launching](https://github.com/chrisism/plugin.program.akl/wiki/Launching)**.
+With this menu option you can associate a new launcher with this collection. The launcher is the actual application or script that will be executed once you select a ROM in this collection. For more details read the page about **[Launching](https://github.com/chrisism/plugin.program.akl/wiki/Launchers)**.
 
 # Setting up collections
 Wintermute0110 has a some good documentation about setting up certain emulator configurations.
