@@ -1,5 +1,5 @@
 
-Within AKL you can categorize all your ROMs and collections so that you will have a better overview of what is in your library. The way how you want to categorize is completely up to you. AKL supports multiple layers of categories, meaning that a category can have subcategories underneath. Furthermore a category in AKL has a full metadata set associated so you can give it extra details like year, studio and plot.
+Within AKL you can categorize all your [ROMs](https://github.com/chrisism/plugin.program.akl/wiki/ROM) and [collections](https://github.com/chrisism/plugin.program.akl/wiki/ROM-Collection) so that you will have a better overview of what is in your library. This will give you a much more enhanced way of going through all the ROMs from all added [sources](https://github.com/chrisism/plugin.program.akl/wiki/Sources). The way how you want to categorize is completely up to you. AKL supports multiple layers of categories, meaning that a category can have subcategories underneath. Furthermore a category in AKL has a full metadata set associated so you can give it extra details like year, studio and plot.
 
 # Example layout
 Here is an example setup where in the root we have create two main categories, namely *Arcade* and *Consoles*. Underneath *Arcade* we directly put two ROM collections for MAME ROMs and one for Capcom specific ROMs.  
@@ -56,7 +56,7 @@ You can change the assets of the category, like the icon and the fanart. Dependi
 ![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/wiki_edit_category_assets.png)
 
 ### Local assets directory
-The first time that you are changing the assets, it will notice that the assets directory for this category is not yet set. The assets directory is the location on your storage where all the images or assets for this category are saved. It will ask you to configure it which lets you select a certain location on the storage where all needed directories will be created and any asset files will be stored. If not it will fall back to the default assets directories of the addon. These default directories can be set through the addon settings and by default should point to `<kodi-userdata-dir>/addondata/plugin.program.akl/asset-categories/...`.
+Assets can come from any location you want. By default it will fall back to the default assets directories of the addon. These default directories can be set through the addon settings and by default should point to `<kodi-userdata-dir>/addondata/plugin.program.akl/asset-categories/...`.
 
 ### Selecting an asset
 Once you select a type of asset to change you will get the option on how to select the asset to associate. It gives you the following options:
