@@ -20,3 +20,7 @@ If you open up the context menu for a specific source, you will always have the 
 
 ### Asset/artwork directory
 During creating a new source you will be asked to choose an asset/artwork directory. In that particular location AKL will create new sub directories for each asset type. This will be a default location where artwork is stored for the games or ROMs in this specific source. When running a scraper on your source it will store downloaded artwork in those directories.
+
+## Standalone ROM
+One of the options when adding a source to your library is the _Standalone ROM_. While in most cases you will have a collection of ROMs and games you want to launch through AKL, it is also possible to just simply add one single standalone game or ROM. It will behave similar to any other ROM, but instead of having a Scanner associated with it it will simply have a location of that particular standalone entity.  
+Just like with other ROMs you can associate a launcher with it. In the case of a directly executable application you should associate a launcher that is configured to directly launch the item, see [creating a launcher](https://github.com/chrisism/plugin.program.akl/wiki/Launchers#creating-a-new-launcher).

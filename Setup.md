@@ -20,6 +20,7 @@ From here you will have the possibility to add:
 
 # Possibilities
 Once you have created your library structure you can fill, prettify and execute everything in it. You can choose to:
-- [Scan for games/ROMs](https://github.com/chrisism/plugin.program.akl/wiki/Scanning)
+- [Scan for games/ROMs](https://github.com/chrisism/plugin.program.akl/wiki/Sources)
 - [Scrape for metadata and assets](https://github.com/chrisism/plugin.program.akl/wiki/Scraping)
-- [Launch your games and apps](https://github.com/chrisism/plugin.program.akl/wiki/Launching)
+- [Launch your games and apps](https://github.com/chrisism/plugin.program.akl/wiki/Launchers)
+
