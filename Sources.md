@@ -6,7 +6,9 @@ You can go to the Source item on the main page of AKL to view the complete colle
 ### Scanner
 Each source location is associated with a scanner. Scanning is the process of collecting games or ROMs from a specific source and adding them to the Source in AKL. This can be a file scanner that looks up files with certain extensions or an online scanner that reads out certain online accounts or storages.
 If you open up the context menu for a specific source, you will always have the option to *Scan for new ROMs* to add more ROMs into AKL.
-x
+![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/wiki_source_contextmenu.png)
+
+
 ### Steps when adding a new Source:
 - Choose scanner
 ![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/wiki_add_source_scanner.png)
