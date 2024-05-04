@@ -25,8 +25,22 @@ Open AKL and navigate to the location where you like to add the new ROM Collecti
 
 # Import ROMs
 Open up the context menu of a ROM collection and you can either _edit_ the collection or directly import ROMs using the configured import rules.
+
 ![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/wiki_collection_contextmenu.png)
 If no rules configured then no import actions are executed. To configure them, go to _Edit_ and then _Manage ROMs_.
+
+# Rule sets
+Under manage ROMs you can add new import rulesets. A ruleset is either associated with a specific source or all sources. The ruleset optionally consists of rules. When no rule is added the ruleset will simply get all ROMs from the associated source. If one or more rules are added, you can choose to either execute them with an AND condition or an OR condition. So either a ROM should satisfy all the rules or just one of them.
+
+![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/wiki_collection_ruleset.png)
+
+When adding a rule, you will be able to select a certain metadata field you want to validate. After which you choose how to validate the value of that field and then the actual value to validate against.
+
+![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/wiki_collection_rule_field.png)
+![](https://raw.githubusercontent.com/wiki/chrisism/plugin.program.akl/screenshots/wiki_collection_rule_operator.png)
+
+Using rulesets you can setup your collection the way you want.
+
 
 # Edit ROM Collection
 Each of the entities or library items in AKL has certain metadata and assets associated. These can be changed after creation the give all the needed details about each entity. Depending on the kodi skin it will be displayed in a certain way on your screen. In the case of ROM collections you can also apply launchers to further complete your collection.  
