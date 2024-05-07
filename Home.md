@@ -14,6 +14,8 @@ Plugins are available for scanning your ROMs from different locations on your di
 1. [Installation](https://github.com/chrisism/plugin.program.akl/wiki/Installation)
 2. [Setup](https://github.com/chrisism/plugin.program.akl/wiki/Setup)
 
+or go for a [Running start](https://github.com/chrisism/plugin.program.akl/wiki/Running-start).
+
 ## The basics elements
 1. [Sources](https://github.com/chrisism/plugin.program.akl/wiki/Sources)
 2. [Launchers](https://github.com/chrisism/plugin.program.akl/wiki/Launchers)
